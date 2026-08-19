@@ -1,0 +1,116 @@
+/**
+ * SweetAlert2: Liquid Glass para modal "Procesando solicitud..."
+ * y spinner más visible (que se note que da vuelta).
+ */
+
+/* Modal de carga: efecto Liquid Glass */
+div:where(.swal2-container) div:where(.swal2-popup).swal2-loading {
+    background: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(255, 255, 255, 0.3) inset;
+}
+
+/* Backdrop con ligero blur para reforzar el glass */
+div:where(.swal2-container).swal2-backdrop-show {
+    background: rgba(0, 0, 0, 0.35) !important;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+/* Spinner: más grande, más rápido y más visible (que se note que da vuelta) */
+div:where(.swal2-container) div:where(.swal2-loader) {
+    width: 3em !important;
+    height: 3em !important;
+    margin: 0 1.5em !important;
+    border-width: 0.35em !important;
+    border-color: #696cff transparent #696cff transparent !important;
+    animation: swal2-rotate-loading 0.75s linear 0s infinite normal !important;
+}
+
+/* Dark mode: modal de carga Liquid Glass */
+body.dark-mode div:where(.swal2-container) div:where(.swal2-popup).swal2-loading {
+    background: rgba(30, 41, 59, 0.92) !important;
+    border-color: rgba(71, 85, 105, 0.5) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(51, 65, 85, 0.3) inset;
+}
+
+body.dark-mode div:where(.swal2-container) div:where(.swal2-loader) {
+    border-color: #818cf8 transparent #818cf8 transparent !important;
+}
+
+/* Botón confirmar con clases Bootstrap (Swal buttonsStyling: false) */
+div:where(.swal2-container) .swal2-actions .swal2-confirm.btn {
+    margin: 0.25rem 0 0 !important;
+    border-radius: 0.5rem !important;
+    min-height: 2.5rem;
+    line-height: 1.25;
+    box-shadow: 0 2px 8px rgba(105, 108, 255, 0.28);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+div:where(.swal2-container) .swal2-actions .swal2-confirm.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(105, 108, 255, 0.38);
+}
+div:where(.swal2-container) .swal2-actions .swal2-confirm.btn.btn-success {
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.25);
+}
+div:where(.swal2-container) .swal2-actions .swal2-confirm.btn.btn-success:hover {
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.35);
+}
+div:where(.swal2-container) .swal2-actions .swal2-confirm.btn.btn-danger {
+    box-shadow: 0 2px 8px rgba(220, 53, 69, 0.28);
+}
+div:where(.swal2-container) .swal2-actions .swal2-confirm.btn.btn-danger:hover {
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.38);
+}
+body.dark-mode div:where(.swal2-container) .swal2-actions .swal2-confirm.btn.btn-primary {
+    box-shadow: 0 2px 10px rgba(129, 140, 248, 0.35);
+}
+
+/* Modales Bootstrap: Liquid Glass (ej. Detalle dictamen Sabueso) */
+.modal-content.modal-content-glass {
+    background: rgba(255, 255, 255, 0.88) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(255, 255, 255, 0.3) inset;
+}
+body.dark-mode .modal-content.modal-content-glass {
+    background: rgba(30, 41, 59, 0.92) !important;
+    border-color: rgba(71, 85, 105, 0.5) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(51, 65, 85, 0.3) inset;
+}
+
+/* ── "Enviado" unificado (spartaSwalEnviadoOk) ── */
+div:where(.swal2-container) .swal-enviado-ok-popup {
+    border-radius: 1rem;
+    padding: 1.5rem 1.75rem 1.15rem;
+    box-shadow: 0 12px 40px rgba(15, 23, 42, 0.18);
+}
+div:where(.swal2-container) .swal-enviado-ok-popup .swal2-title {
+    color: #1f2937;
+    font-weight: 700;
+    font-size: 1.35rem;
+    padding-top: 0.15rem;
+}
+div:where(.swal2-container) .swal-enviado-ok-popup .swal2-html-container,
+div:where(.swal2-container) .swal-enviado-ok-popup .swal2-content {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+div:where(.swal2-container) .swal-enviado-ok-popup .swal2-confirm.swal-enviado-ok-btn {
+    border-radius: 0.65rem !important;
+    font-weight: 600;
+    min-width: 5.5rem;
+    padding: 0.55rem 1.5rem !important;
+}
+body.dark-mode div:where(.swal2-container) .swal-enviado-ok-popup .swal2-title {
+    color: #f1f5f9;
+}
+body.dark-mode div:where(.swal2-container) .swal-enviado-ok-popup .swal2-html-container,
+body.dark-mode div:where(.swal2-container) .swal-enviado-ok-popup .swal2-content {
+    color: #94a3b8;
+}

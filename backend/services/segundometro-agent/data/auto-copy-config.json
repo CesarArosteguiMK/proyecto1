@@ -1,0 +1,41 @@
+{
+  "enabled": true,
+  "preRunMonitoreo": true,
+  "horarios": [
+    "07:40",
+    "09:40",
+    "11:40",
+    "13:40",
+    "14:40",
+    "16:40",
+    "18:40",
+    "20:40",
+    "00:05"
+  ],
+  "lastRunBySlot": {
+    "truncar_auto_07_00": "2026-07-28",
+    "08:03": "2026-07-07",
+    "fallback_09:40": "2026-07-30",
+    "fallback_11:40": "2026-07-30",
+    "fallback_13:40": "2026-07-29",
+    "fallback_14:40": "2026-07-30",
+    "fallback_16:40": "2026-07-30",
+    "fallback_18:40": "2026-07-30",
+    "fallback_20:40": "2026-07-30",
+    "fallback_00:05": "2026-07-31",
+    "fallback_07:40": "2026-07-31",
+    "fallback_23:52": "2026-07-30",
+    "13:42": "2026-07-25"
+  },
+  "lastRunResult": {
+    "success": true,
+    "mensaje": "Proceso completado: 77254 registros copiados y tabla truncada.",
+    "tipo": "truncar_auto",
+    "fecha": "2026-07-28",
+    "hora": "07:00",
+    "registros_copiados": 77254,
+    "url_php": "http://localhost/index.php?url=segundometro/truncarAutomaticoAgente"
+  },
+  "pruebaEjecutarEn": null,
+  "pruebaNoAntesDe": null
+}

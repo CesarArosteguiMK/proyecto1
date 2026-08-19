@@ -1,0 +1,25 @@
+Options -Multiviews
+
+<IfModule mod_php.c>
+    php_value upload_max_filesize 900M
+    php_value post_max_size 950M
+    php_value max_file_uploads 1000
+    php_value memory_limit 1536M
+    php_value max_execution_time 0
+    php_value max_input_time -1
+</IfModule>
+<IfModule php_module>
+    php_value upload_max_filesize 900M
+    php_value post_max_size 950M
+    php_value max_file_uploads 1000
+    php_value memory_limit 1536M
+    php_value max_execution_time 0
+    php_value max_input_time -1
+</IfModule>
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+
+RewriteRule ^(.+)$ index.php?url=$1 [QSA]

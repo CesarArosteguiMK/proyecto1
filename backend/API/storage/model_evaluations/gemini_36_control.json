@@ -1,0 +1,30 @@
+{
+  "tipo": "comparacion_controlada_gemini_documental",
+  "fecha_utc": "2026-08-14T18:57:08.266405+00:00",
+  "reglas": {
+    "sin_fallback": true,
+    "sin_cache": true,
+    "sin_modificar_expedientes": true,
+    "mismos_archivos_y_prompts_por_modelo": true
+  },
+  "casos": [
+    {
+      "caso": "identificacion",
+      "tipo_esperado": "identificacion_oficial"
+    },
+    {
+      "caso": "solicitud_interna",
+      "tipo_esperado": "solicitud_interna"
+    },
+    {
+      "caso": "estado_cuenta",
+      "tipo_esperado": "estado_cuenta"
+    }
+  ],
+  "resultados": [
+    {
+      "modelo_solicitado": "gemini-3.6-flash",
+      "error": "RuntimeError: Gemini HTTP 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+    }
+  ]
+}

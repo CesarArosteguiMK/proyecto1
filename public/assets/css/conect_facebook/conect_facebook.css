@@ -1,0 +1,2 @@
+.facebook-posts textarea { resize: vertical; min-height: 180px; }
+.facebook-posts__content { white-space: pre-wrap; overflow-wrap: anywhere; }

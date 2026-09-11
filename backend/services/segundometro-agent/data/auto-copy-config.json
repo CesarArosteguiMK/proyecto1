@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "preRunMonitoreo": true,
+  "horarios": [
+    "07:40",
+    "09:40",
+    "11:40",
+    "13:40",
+    "14:40",
+    "16:40",
+    "18:40",
+    "20:40",
+    "00:05"
+  ],
+  "lastRunBySlot": {},
+  "lastRunResult": {
+    "success": false,
+    "mensaje": "Truncar automatico (martes 07:00-07:29 CDMX): No autorizado (solo localhost)",
+    "tipo": "truncar_auto",
+    "fecha": "2026-08-18",
+    "hora": "07:29"
+  },
+  "pruebaEjecutarEn": null,
+  "pruebaNoAntesDe": null
+}

@@ -1,0 +1,20 @@
+:root {
+  --bv-card-border: #e7ebf1;
+  --bv-table-heading: #607089;
+}
+
+#bibliotecaVirtual .bv-table thead th {
+  color: var(--bv-table-heading);
+  font-size: .72rem;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+#bibliotecaVirtual .bv-metric {
+  border-color: var(--bv-card-border) !important;
+}
+
+@media (max-width: 575.98px) {
+  #bibliotecaVirtual .bv-actions .btn { flex: 1 1 100%; }
+}

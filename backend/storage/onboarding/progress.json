@@ -1,0 +1,113 @@
+{
+    "version": 1,
+    "users": {
+        "2329": {
+            "id_usuario": 2329,
+            "videos": {
+                "bienvenida": true,
+                "modulos": {
+                    "legacyapp": true,
+                    "nomina": true,
+                    "asistencia": true,
+                    "bonos": true,
+                    "recibos_nomina": true
+                }
+            },
+            "evaluaciones": {
+                "corporativa": true,
+                "especializada": false
+            },
+            "feedback": false,
+            "finalizado": false,
+            "celebracion_mostrada": false,
+            "updated_at": "2026-08-05T17:22:59-06:00"
+        },
+        "1155": {
+            "id_usuario": 1155,
+            "videos": {
+                "bienvenida": true,
+                "modulos": {
+                    "asistencia": true,
+                    "legacyapp": true,
+                    "nomina": true,
+                    "bonos": true,
+                    "recibos_nomina": true,
+                    "cambio_cuenta": true,
+                    "incapacidades": true,
+                    "cultura": true,
+                    "valores": true
+                }
+            },
+            "evaluaciones": {
+                "corporativa": true,
+                "especializada": false
+            },
+            "feedback": false,
+            "finalizado": false,
+            "celebracion_mostrada": false,
+            "updated_at": "2026-08-07T18:55:47-06:00"
+        },
+        "1156": {
+            "id_usuario": 1156,
+            "videos": {
+                "bienvenida": true,
+                "modulos": {
+                    "legacyapp": true,
+                    "valores": true,
+                    "incapacidades": true,
+                    "recibos_nomina": true,
+                    "bonos": true
+                }
+            },
+            "evaluaciones": {
+                "corporativa": false,
+                "especializada": false
+            },
+            "feedback": false,
+            "finalizado": false,
+            "celebracion_mostrada": false,
+            "updated_at": "2026-08-13T14:02:51-06:00"
+        },
+        "1": {
+            "id_usuario": 1,
+            "videos": {
+                "bienvenida": false,
+                "modulos": {
+                    "valores": true
+                }
+            },
+            "evaluaciones": {
+                "corporativa": false,
+                "especializada": false
+            },
+            "feedback": false,
+            "finalizado": false,
+            "celebracion_mostrada": false,
+            "updated_at": "2026-08-06T17:08:24-06:00"
+        },
+        "1158": {
+            "id_usuario": 1158,
+            "videos": {
+                "bienvenida": true,
+                "modulos": {
+                    "asistencia": true,
+                    "nomina": true,
+                    "bonos": true,
+                    "recibos_nomina": true,
+                    "cambio_cuenta": true,
+                    "incapacidades": true,
+                    "valores": true,
+                    "cultura": true
+                }
+            },
+            "evaluaciones": {
+                "corporativa": false,
+                "especializada": false
+            },
+            "feedback": false,
+            "finalizado": false,
+            "celebracion_mostrada": false,
+            "updated_at": "2026-08-11T14:32:15-06:00"
+        }
+    }
+}

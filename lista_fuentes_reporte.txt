@@ -1,0 +1,123 @@
+C:\xampp\htdocs\temp_dev\Auditoria_RRHH\informe_optimizacion_carga_auditoria_interna.md|2026-08-19|2026-08-19|4460
+C:\xampp\htdocs\temp_dev\Auditoria_RRHH\informe_sensible_sin_ddl_y_log_carga.md|2026-08-19|2026-08-20|9769
+C:\xampp\htdocs\temp_dev\Biblioteca\Base de Datos\README.md|2026-08-12|2026-08-12|662
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\01_alcance_y_reglas.md|2026-08-12|2026-08-13|1809
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\02_base_de_datos_y_produccion.md|2026-08-12|2026-08-12|1037
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\03_arquitectura_mvc_y_interfaz.md|2026-08-12|2026-08-13|1556
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\04_verificacion_produccion_2026-08-12.md|2026-08-12|2026-08-12|923
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\05_componentes_bootstrap_reutilizables.md|2026-08-13|2026-08-13|2161
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\06_actualizacion_integral_2026-08-21.md|2026-08-21|2026-08-21|642
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\07_conexion_y_validacion_productiva_2026-08-21.md|2026-08-21|2026-08-21|1060
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\08_catalogos_y_codigos_documentales_2026-08-21.md|2026-08-21|2026-08-21|1269
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\09_archivos_versionado_y_trazabilidad_2026-08-21.md|2026-08-21|2026-08-21|867
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\10_permisos_y_acceso_2026-08-21.md|2026-08-21|2026-08-21|728
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\11_interfaz_componentes_y_cargas_2026-08-21.md|2026-08-21|2026-08-21|1364
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\12_validaciones_tecnicas_2026-08-21.md|2026-08-21|2026-08-21|873
+C:\xampp\htdocs\temp_dev\Biblioteca\Documentacion\README.md|2026-08-12|2026-08-21|1567
+C:\xampp\htdocs\temp_dev\Capital Humano\Documentacion\auditoria\CAMBIOS_MODULO_AUDITORIA_RRHH.md|2026-08-21|2026-08-21|5338
+C:\xampp\htdocs\temp_dev\Capital Humano\Documentacion\Modulos afectados\2026-08-19_componente_reutilizable.md|2026-08-21|2026-08-21|688
+C:\xampp\htdocs\temp_dev\Capital Humano\Documentacion\Modulos afectados\2026-08-19_organizacion.md|2026-08-21|2026-08-21|974
+C:\xampp\htdocs\temp_dev\Capital Humano\Documentacion\Modulos afectados\2026-08-19_reporteria.md|2026-08-21|2026-08-21|803
+C:\xampp\htdocs\temp_dev\Capital Humano\Documentacion\Modulos afectados\2026-08-19_seguimiento.md|2026-08-21|2026-08-21|651
+C:\xampp\htdocs\temp_dev\Capital Humano\Documentacion\Modulos afectados\2026-08-19_seleccion_de_personal.md|2026-08-21|2026-08-21|894
+C:\xampp\htdocs\temp_dev\Capital Humano\Documentacion\Modulos afectados\INDICE.md|2026-08-21|2026-08-21|587
+C:\xampp\htdocs\temp_dev\conexion_wa\01-meta-cloudflare-webhook.md|2026-08-11|2026-08-11|7570
+C:\xampp\htdocs\temp_dev\conexion_wa\02-sparta-produccion.md|2026-08-11|2026-08-11|9213
+C:\xampp\htdocs\temp_dev\cronograma_gestor_reclutamiento_ia_10_dias.html|2026-08-06|2026-08-06|12713
+C:\xampp\htdocs\temp_dev\cronograma_gestor_reclutamiento_ia.html|2026-08-06|2026-08-06|16148
+C:\xampp\htdocs\temp_dev\cronograma_gestor_reclutamiento_ia.md|2026-08-06|2026-08-06|11580
+C:\xampp\htdocs\temp_dev\diseno-agil-reclutamiento-vista.html|2026-08-10|2026-08-10|45602
+C:\xampp\htdocs\temp_dev\diseno-agil-reclutamiento.html|2026-08-10|2026-08-10|10555
+C:\xampp\htdocs\temp_dev\Documentos prueba\cv_karla_mendez_ejecutiva_cobranza.pdf|2026-08-10|2026-08-10|3828
+C:\xampp\htdocs\temp_dev\Documentos prueba\cv_mariana_lopez_ejecutiva_cobranza.pdf|2026-08-10|2026-08-10|3630
+C:\xampp\htdocs\temp_dev\Documentos prueba\descripcion_puesto_ejecutivo_cobranza.md|2026-08-10|2026-08-10|3662
+C:\xampp\htdocs\temp_dev\Documentos prueba\documento_prueba_biblioteca_virtual.pdf|2026-08-07|2026-08-07|2833
+C:\xampp\htdocs\temp_dev\Git\Conflictos\Conflicto_2026-08-20_Ajustes_en_Auditoria.md|2026-08-20|2026-08-20|1639
+C:\xampp\htdocs\temp_dev\guia_herramientas_pruebas_y_calidad.pdf|2026-08-19|2026-08-19|10992
+C:\xampp\htdocs\temp_dev\Guias componentes\GUIA_COMPONENTES_STYLE.md|2026-08-21|2026-08-21|1658
+C:\xampp\htdocs\temp_dev\Induccion\Documentacion\curso_induccion_log_final.md|2026-08-10|2026-08-19|25699
+C:\xampp\htdocs\temp_dev\Induccion\Documentacion\reporte_modulo_induccion_2026-08-10.pdf|2026-08-10|2026-08-10|14104
+C:\xampp\htdocs\temp_dev\Induccion\README.md|2026-08-10|2026-08-10|1685
+C:\xampp\htdocs\temp_dev\Induccion\Respaldos\configuracion_pre_base_real_2026-08-13_1100\README.md|2026-08-13|2026-08-13|632
+C:\xampp\htdocs\temp_dev\Log de trabajo\2026-08-06_caphum_notificacion_documental.md|2026-08-06|2026-08-06|2954
+C:\xampp\htdocs\temp_dev\Log de trabajo\2026-08-06_gestion_personal_datos_seguridad.md|2026-08-06|2026-08-06|2976
+C:\xampp\htdocs\temp_dev\Log de trabajo\curso_induccion_log_final.md|2026-08-06|2026-08-19|25699
+C:\xampp\htdocs\temp_dev\mariadb-portable\caphum-app-password.txt|2026-08-07|2026-08-07|32
+C:\xampp\htdocs\temp_dev\mariadb-portable\caphum-root-password.txt|2026-08-07|2026-08-07|32
+C:\xampp\htdocs\temp_dev\mariadb-portable\mariadb-11.8.2-winx64\README.md|2026-08-07|2025-05-21|2619
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-0-preparacion-y-linea-base.md|2026-08-07|2026-08-07|11544
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-1-inventario-tecnico.md|2026-08-07|2026-08-07|9163
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-10-linea-base-gestion-personal.md|2026-08-07|2026-08-07|2609
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-11-contrato-seguro-gestion-personal.md|2026-08-07|2026-08-07|2728
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-12-equivalencia-mapeo-gestion-personal.md|2026-08-07|2026-08-07|2474
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-13-limpieza-mapeo-gestion-personal.md|2026-08-07|2026-08-07|1812
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-14-dependencias-vista-gestion-personal.md|2026-08-07|2026-08-07|3315
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-15-estabilidad-paginacion-gestion.md|2026-08-10|2026-08-10|1179
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-16-catalogo-empresas-gestion.md|2026-08-10|2026-08-10|1043
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-17-enriquecimiento-paginacion-gestion.md|2026-08-10|2026-08-10|900
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-18-integracion-local-paginacion-gestion.md|2026-08-10|2026-08-10|1879
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-19-diseno-paginacion-real-gestion.md|2026-08-11|2026-08-11|3361
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-2-linea-base-pruebas-contratos-rendimiento.md|2026-08-07|2026-08-07|15123
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-20-paginacion-real-mariadb-gestion.md|2026-08-11|2026-08-11|2888
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-21-filtros-servidor-gestion.md|2026-08-13|2026-08-13|2660
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-22-catalogo-ids-filtros-gestion.md|2026-08-13|2026-08-13|1725
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-23-traduccion-filtros-ui-paginada.md|2026-08-13|2026-08-13|1846
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-24-recarga-filtros-paginados.md|2026-08-13|2026-08-13|1609
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-25-controles-visuales-paginacion.md|2026-08-13|2026-08-13|1674
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-26-filtros-tipo-puesto-servidor.md|2026-08-15|2026-08-15|1786
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-3-errores-documentales.md|2026-08-07|2026-08-07|4791
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-3-reporte-detallado-para-produccion.md|2026-08-07|2026-08-07|9330
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-4-permisos-expedientes-rrhh.md|2026-08-07|2026-08-07|5880
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-5-medicion-resumen-expedientes.md|2026-08-07|2026-08-07|6599
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-6-volumen-y-diseno-paginacion.md|2026-08-07|2026-08-07|4267
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-7-paginacion-expedientes-rrhh.md|2026-08-07|2026-08-07|6477
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-8-revision-indices-expedientes.md|2026-08-07|2026-08-07|3193
+C:\xampp\htdocs\temp_dev\Optimizacion Capital Humano\fase-9-inventario-gestion-personal.md|2026-08-07|2026-08-07|3097
+C:\xampp\htdocs\temp_dev\Reclutamiento\Base de datos\00_orden_instalacion_reclutamiento.md|2026-08-18|2026-08-18|646
+C:\xampp\htdocs\temp_dev\Reclutamiento\Base de datos\04_relaciones_corporativas_produccion.md|2026-08-10|2026-08-18|1983
+C:\xampp\htdocs\temp_dev\Reclutamiento\Base de datos\reclutamiento_clasificacion_tablas.md|2026-08-18|2026-08-18|5454
+C:\xampp\htdocs\temp_dev\Reclutamiento\Detalles\analisis-comparativo-reclutamiento.md|2026-08-10|2026-08-10|6669
+C:\xampp\htdocs\temp_dev\Reclutamiento\Detalles\flujo-adaptacion-rh.md|2026-08-11|2026-08-11|8366
+C:\xampp\htdocs\temp_dev\Reclutamiento\Detalles\flujo-base-sparta.md|2026-08-11|2026-08-11|7016
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\01_definicion_y_alcance_reclutamiento.md|2026-08-10|2026-08-10|7264
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\02_diseno_funcional_agil_reclutamiento.md|2026-08-10|2026-08-10|8947
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\02_diseno_funcional_reclutamiento.md|2026-08-10|2026-08-10|7103
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\03_esqueleto_funcional_reclutamiento.md|2026-08-10|2026-08-10|2527
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\04_propuesta_tablas_reclutamiento.md|2026-08-10|2026-08-10|9930
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\05_estado_implementacion_fase_1.md|2026-08-10|2026-08-10|2289
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\06_evaluacion_analisis_comparativo.md|2026-08-10|2026-08-10|2254
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\07_configuracion_gemini_api.md|2026-08-10|2026-08-10|1706
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\08_estructura_visual_responsiva_reclutamiento.md|2026-08-11|2026-08-11|3351
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\09_medidores_operativos_reclutamiento.md|2026-08-11|2026-08-11|2278
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\10_correccion_roles_y_acentos.md|2026-08-11|2026-08-11|869
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\11_ajustes_responsivos_componentes.md|2026-08-11|2026-08-11|1027
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\12_prueba_masiva_integral.md|2026-08-12|2026-08-12|1222
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\13_bandeja_reclutamiento_canales.md|2026-08-12|2026-08-12|1265
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\14_estilo_visual_reclutamiento.md|2026-08-12|2026-08-12|960
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\15_envio_prueba_canales.md|2026-08-12|2026-08-12|1059
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\16_persistencia_contexto_interfaz.md|2026-08-12|2026-08-12|912
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\17_publicacion_directa_facebook.md|2026-08-12|2026-08-12|1096
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\18_errores_envio_canales.md|2026-08-12|2026-08-12|1151
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\19_sincronizacion_bandeja_canales.md|2026-08-12|2026-08-12|1124
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\20_creativo_ia_publicacion_facebook.md|2026-08-12|2026-08-12|1062
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\21_ajuste_vista_previa_creativo.md|2026-08-12|2026-08-12|311
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\22_datos_operativos_y_bandeja.md|2026-08-12|2026-08-12|1369
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\23_operacion_prospectos_vacantes_lider.md|2026-08-12|2026-08-12|1534
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\24_perfil_marketing.md|2026-08-12|2026-08-12|458
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\25_limpieza_referencias_operativas.md|2026-08-12|2026-08-12|400
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\26_catalogo_ubicaciones_vacantes.md|2026-08-13|2026-08-13|1118
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\27_ficha_operativa_vacante.md|2026-08-13|2026-08-13|1917
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\28_reporte_consolidado_modulo_reclutamiento.md|2026-08-15|2026-08-17|24887
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\29_diagrama_integracion_meta_sparta.pdf|2026-08-19|2026-08-19|78327
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\29_guia_tecnica_y_entrega_reclutamiento.md|2026-08-17|2026-08-17|12153
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\30_evaluacion_modulos_reclutamiento.md|2026-08-17|2026-08-17|5388
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\31_guia_operativa_por_modulo_para_otro_chat.md|2026-08-17|2026-08-17|7944
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\32_integracion_estado_semanal_vacantes.md|2026-08-21|2026-08-21|6296
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\Informe_Decision_WhatsApp_RH.pdf|2026-08-18|2026-08-18|9124
+C:\xampp\htdocs\temp_dev\Reclutamiento\Documentacion\Informe_Solicitud_Coexistencia_WhatsApp_RH.pdf|2026-08-18|2026-08-18|13567
+C:\xampp\htdocs\temp_dev\reporte_alcance_gestor_reclutamiento_ia.html|2026-08-07|2026-08-07|15968
+C:\xampp\htdocs\temp_dev\sparta_proyecto_documentos_locales\01_definicion_y_alcance_reclutamiento.md|2026-08-10|2026-08-10|7264
+C:\xampp\htdocs\temp_dev\sparta_proyecto_documentos_locales\02_diseno_funcional_agil_reclutamiento.md|2026-08-10|2026-08-10|8947
+C:\xampp\htdocs\temp_dev\sparta_proyecto_documentos_locales\02_diseno_funcional_reclutamiento.md|2026-08-10|2026-08-10|7103
+C:\xampp\htdocs\temp_dev\sparta_proyecto_documentos_locales\03_esqueleto_funcional_reclutamiento.md|2026-08-10|2026-08-10|2527
+C:\xampp\htdocs\temp_dev\sparta_proyecto_documentos_locales\04_propuesta_tablas_reclutamiento.md|2026-08-10|2026-08-10|9930

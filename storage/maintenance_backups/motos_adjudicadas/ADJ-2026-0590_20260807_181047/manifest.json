@@ -1,0 +1,33 @@
+{
+    "completed_at": "2026-08-07T18:10:48+02:00",
+    "status": "completed",
+    "target": {
+        "folio": "ADJ-2026-0590",
+        "credit": 829026,
+        "operation_id": 4312,
+        "assignment_id": 613,
+        "legacy_campaign": 432
+    },
+    "backup_file": "C:\\xampp\\htdocs\\sparta_ledger/storage/maintenance_backups/motos_adjudicadas/ADJ-2026-0590_20260807_181047/backup.json",
+    "backup_sha256": "5694b63cb9e90c2aed4298ca56304b688aefc73ef76127599a90050f6825b17c",
+    "backup_size": 43541,
+    "deleted_local": {
+        "adj_evidencia_respaldo": 12,
+        "adj_bitacora": 1,
+        "adj_evidencia": 12,
+        "adj_operacion": 1,
+        "asigna_creditos_adjudicacion": 1
+    },
+    "deleted_legacy": [],
+    "removed_public_files": 12,
+    "verification": {
+        "operation": 0,
+        "assignment": 0,
+        "evidences": 0,
+        "evidence_backups_live_table": 0,
+        "legacy_tasks": 0,
+        "legacy_related_dictums": 0,
+        "public_files_remaining": 0,
+        "private_backup_files_remaining": 12
+    }
+}

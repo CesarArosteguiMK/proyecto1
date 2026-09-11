@@ -1,0 +1,50 @@
+/*
+ * Componente reutilizable de métricas.
+ * Uso: .sparta-metric-card y .sparta-metric-counter; los modificadores de
+ * color pueden aprovechar las variables Bootstrap (--bs-primary, etc.).
+ */
+.sparta-metric-card {
+  background: #fff;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-left: 3px solid var(--sparta-metric-color, var(--bs-secondary, #6c757d));
+  border-radius: .55rem;
+  box-shadow: 0 4px 14px rgba(30, 41, 59, .04);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.sparta-metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(30, 41, 59, .09);
+}
+
+.sparta-metric-card--primary { --sparta-metric-color: var(--bs-primary); }
+.sparta-metric-card--success { --sparta-metric-color: var(--bs-success); }
+.sparta-metric-card--info { --sparta-metric-color: var(--bs-info); }
+.sparta-metric-card--warning { --sparta-metric-color: var(--bs-warning); }
+.sparta-metric-card--danger { --sparta-metric-color: var(--bs-danger); }
+
+.sparta-metric-counter {
+  font-variant-numeric: tabular-nums;
+  will-change: contents;
+}
+
+/* Spinner reutilizable: escudo espartano para estados de carga. */
+.spinner-escudo,
+.sparta-spinner-escudo {
+  width: var(--sparta-spinner-size, 32px);
+  height: var(--sparta-spinner-size, 32px);
+  object-fit: contain;
+  animation: giro-escudo 950ms linear infinite;
+  will-change: transform;
+}
+
+@keyframes giro-escudo {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sparta-metric-card { transition: none; }
+  .sparta-metric-card:hover { transform: none; }
+  .spinner-escudo,
+  .sparta-spinner-escudo { animation: none; }
+}

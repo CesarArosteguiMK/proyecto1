@@ -1,0 +1,42 @@
+{
+    "destinatarios": [
+        {
+            "email": "roman.jimenez@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "marlon.flores@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "hector.ruiz@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "guillermo.garcia@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "jesus.ruvalcaba@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "josealberto.hernandez@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "josue.aldrete@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "erika.ortiz@maxikash.mx",
+            "activo": true
+        },
+        {
+            "email": "lrgonzalez033@gmail.com",
+            "activo": false
+        }
+    ],
+    "updated_at": "2026-07-21T12:00:00-06:00",
+    "updated_by": 1
+}

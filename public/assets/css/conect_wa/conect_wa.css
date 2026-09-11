@@ -1,0 +1,53 @@
+[data-conect-wa] .wa-chat{display:grid;grid-template-columns:320px minmax(0,1fr);min-height:620px;overflow:hidden}.wa-chat__contacts{border-right:1px solid #e7e9ee;background:#fff}.wa-chat__contacts-head,.wa-chat__thread-head{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;border-bottom:1px solid #e7e9ee}.wa-chat__contacts-list{overflow:auto;max-height:552px}.wa-contact{display:block;width:100%;padding:1rem 1.25rem;text-align:left;border:0;border-bottom:1px solid #f0f1f4;background:#fff}.wa-contact:hover,.wa-contact.is-active{background:#eef4ff}.wa-contact strong,.wa-contact small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wa-contact small,.wa-chat__thread-head small,.wa-chat__note{color:#6c757d;font-size:.78rem}.wa-chat__thread{display:flex;flex-direction:column;min-width:0;background:#f7f8fa}.wa-chat__thread-head{background:#fff}.wa-chat__thread-head div{display:flex;flex-direction:column}.wa-chat__messages{flex:1;min-height:360px;max-height:410px;padding:1.25rem;overflow:auto;display:flex;flex-direction:column;gap:.65rem}.wa-message{max-width:76%;padding:.7rem .85rem;border-radius:1rem;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06);white-space:pre-wrap}.wa-message--out{align-self:flex-end;background:#dbeafe}.wa-message--in{align-self:flex-start}.wa-message small{display:block;margin-top:.3rem;color:#687385;font-size:.72rem}.wa-message__file{display:flex;align-items:center;gap:.45rem;margin-top:.6rem;padding:.5rem .6rem;border-radius:.55rem;background:rgba(255,255,255,.7);color:#b42318;text-decoration:none;font-weight:600;font-size:.86rem}.wa-message__file--pending{color:#687385;font-weight:500}.wa-chat__composer{padding:1rem;background:#fff;border-top:1px solid #e7e9ee;display:grid;grid-template-columns:auto minmax(150px,.7fr) auto minmax(180px,1.8fr) auto;gap:.6rem;align-items:end}.wa-chat__composer textarea{resize:vertical;min-height:42px}.wa-chat__note{display:block;padding:0 .9rem .85rem;background:#fff}.wa-chat__empty{padding:1rem;color:#6c757d;text-align:center}@media(max-width:768px){[data-conect-wa] .wa-chat{grid-template-columns:1fr}.wa-chat__contacts{border-right:0;border-bottom:1px solid #e7e9ee}.wa-chat__contacts-list{max-height:200px}.wa-chat__composer{grid-template-columns:1fr}.wa-chat__messages{min-height:300px}}
+
+/* ConectWA usa superficies propias; se ajustan aquí para no depender de la
+   cascada global del tema oscuro. */
+body.dark-mode [data-conect-wa] .wa-chat__contacts,
+body.dark-mode [data-conect-wa] .wa-chat__contacts-head,
+body.dark-mode [data-conect-wa] .wa-chat__thread-head,
+body.dark-mode [data-conect-wa] .wa-chat__composer,
+body.dark-mode [data-conect-wa] .wa-chat__note {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode [data-conect-wa] .wa-chat__thread {
+    background: #0f172a !important;
+}
+
+body.dark-mode [data-conect-wa] .wa-contact {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode [data-conect-wa] .wa-contact:hover,
+body.dark-mode [data-conect-wa] .wa-contact.is-active {
+    background: #263b56 !important;
+}
+
+body.dark-mode [data-conect-wa] .wa-message--in {
+    background: #1e293b !important;
+    color: #f1f5f9 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .35) !important;
+}
+
+body.dark-mode [data-conect-wa] .wa-message--out {
+    background: #1e3a5f !important;
+    color: #eff6ff !important;
+}
+
+body.dark-mode [data-conect-wa] .wa-contact small,
+body.dark-mode [data-conect-wa] .wa-chat__thread-head small,
+body.dark-mode [data-conect-wa] .wa-chat__note,
+body.dark-mode [data-conect-wa] .wa-message small,
+body.dark-mode [data-conect-wa] .wa-chat__empty,
+body.dark-mode [data-conect-wa] .wa-message__file--pending {
+    color: #cbd5e1 !important;
+}
+
+body.dark-mode [data-conect-wa] .wa-message__file {
+    background: rgba(15, 23, 42, .62) !important;
+    color: #fca5a5 !important;
+}

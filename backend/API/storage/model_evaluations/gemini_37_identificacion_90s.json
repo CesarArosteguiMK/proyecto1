@@ -1,0 +1,22 @@
+{
+  "tipo": "comparacion_controlada_gemini_documental",
+  "fecha_utc": "2026-08-14T19:05:31.842560+00:00",
+  "reglas": {
+    "sin_fallback": true,
+    "sin_cache": true,
+    "sin_modificar_expedientes": true,
+    "mismos_archivos_y_prompts_por_modelo": true
+  },
+  "casos": [
+    {
+      "caso": "identificacion",
+      "tipo_esperado": "identificacion_oficial"
+    }
+  ],
+  "resultados": [
+    {
+      "modelo_solicitado": "gemini-3.7-flash",
+      "error": "TimeoutError: Tiempo agotado antes del siguiente intento de IA"
+    }
+  ]
+}

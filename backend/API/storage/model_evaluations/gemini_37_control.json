@@ -1,0 +1,30 @@
+{
+  "tipo": "comparacion_controlada_gemini_documental",
+  "fecha_utc": "2026-08-14T18:59:25.591734+00:00",
+  "reglas": {
+    "sin_fallback": true,
+    "sin_cache": true,
+    "sin_modificar_expedientes": true,
+    "mismos_archivos_y_prompts_por_modelo": true
+  },
+  "casos": [
+    {
+      "caso": "identificacion",
+      "tipo_esperado": "identificacion_oficial"
+    },
+    {
+      "caso": "solicitud_interna",
+      "tipo_esperado": "solicitud_interna"
+    },
+    {
+      "caso": "estado_cuenta",
+      "tipo_esperado": "estado_cuenta"
+    }
+  ],
+  "resultados": [
+    {
+      "modelo_solicitado": "gemini-3.7-flash",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ]
+}

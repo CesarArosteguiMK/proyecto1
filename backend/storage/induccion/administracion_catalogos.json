@@ -1,0 +1,21 @@
+{
+  "porcentajes": {
+    "video_bienvenida": 10,
+    "videos_modulos": 27,
+    "quiz_corporativo": 23,
+    "quiz_puesto": 35,
+    "retroalimentacion": 5
+  },
+  "directorio": [
+    {"id": "dir-rrhh-corporativo", "area": "RRHH Corporativo", "responsable": "Nathaly / Elvira", "whatsapp": "+52 56 1816 7733", "correo": "", "activo": true},
+    {"id": "dir-rrhh-cobranza", "area": "RRHH Cobranza", "responsable": "Owen Ruiz", "whatsapp": "+52 56 5770 7341", "correo": "", "activo": true},
+    {"id": "dir-subdireccion-rrhh", "area": "Subdirección RRHH", "responsable": "Jorge del Angel", "whatsapp": "+52 55 3419 5498", "correo": "", "activo": true},
+    {"id": "dir-nominas", "area": "Nóminas", "responsable": "Allan / Christian", "whatsapp": "+52 55 4065 3300", "correo": "", "activo": true},
+    {"id": "dir-juridico", "area": "Área Legal", "responsable": "Jurídico", "whatsapp": "", "correo": "juridico@maxikash.mx", "activo": true}
+  ],
+  "documentacion": [
+    {"id": "doc-registro-app", "titulo": "Manual de Registro en App", "tipo": "PDF", "descripcion": "PDF explicativo paso a paso (Guía LegacyApp)", "url": "", "archivo_url": "", "archivo_nombre": "", "activo": true},
+    {"id": "doc-calendario-pagos", "titulo": "Calendario de Pagos 2026", "tipo": "PDF", "descripcion": "Fechas oficiales de dispersión", "url": "", "archivo_url": "", "archivo_nombre": "", "activo": true},
+    {"id": "doc-cambio-cuenta", "titulo": "Formato Cambio de Cuenta", "tipo": "PDF", "descripcion": "Formato para actualización de datos bancarios", "url": "", "archivo_url": "", "archivo_nombre": "", "activo": true}
+  ]
+}

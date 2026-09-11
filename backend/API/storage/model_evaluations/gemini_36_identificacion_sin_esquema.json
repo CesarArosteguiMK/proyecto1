@@ -1,0 +1,78 @@
+{
+  "tipo": "comparacion_controlada_gemini_documental",
+  "fecha_utc": "2026-08-14T19:04:19.702652+00:00",
+  "reglas": {
+    "sin_fallback": true,
+    "sin_cache": true,
+    "sin_modificar_expedientes": true,
+    "mismos_archivos_y_prompts_por_modelo": true
+  },
+  "casos": [
+    {
+      "caso": "identificacion",
+      "tipo_esperado": "identificacion_oficial"
+    }
+  ],
+  "resultados": [
+    {
+      "modelo_solicitado": "gemini-3.6-flash",
+      "lecturas": [
+        {
+          "caso": "identificacion",
+          "archivo_sha256": "7c229169026d8691e00faecb90d94cf14d0ef54ffc3f8602490c86e32821deab",
+          "modelo_respondio": "gemini-3.6-flash",
+          "fallback_usado": false,
+          "milisegundos": 23066,
+          "tipo_detectado": "ine",
+          "confianza_lectura": "alta",
+          "calidad_imagen": "buena",
+          "campos_detectados": [
+            "apellido_materno",
+            "apellido_paterno",
+            "clave_elector",
+            "codigo_postal",
+            "curp",
+            "domicilio",
+            "entidad_emisora",
+            "estado",
+            "fecha_expedicion",
+            "fecha_nacimiento",
+            "fecha_vencimiento",
+            "firma_detectada",
+            "municipio",
+            "nacionalidad",
+            "nombre_completo",
+            "nombres",
+            "numero_documento",
+            "sexo"
+          ],
+          "aprobado_rapido": true,
+          "requiere_revision_humana": false,
+          "errores": 0,
+          "advertencias": 0,
+          "segunda_lectura_intentada": false,
+          "segunda_lectura_mejoro_resultado": false,
+          "uso": {
+            "promptTokenCount": 3789,
+            "candidatesTokenCount": 762,
+            "totalTokenCount": 6136,
+            "promptTokensDetails": [
+              {
+                "modality": "IMAGE",
+                "tokenCount": 1102
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 2687
+              }
+            ],
+            "thoughtsTokenCount": 1585,
+            "serviceTier": "standard"
+          }
+        }
+      ],
+      "cruce_visual": null,
+      "milisegundos_totales": 23062
+    }
+  ]
+}

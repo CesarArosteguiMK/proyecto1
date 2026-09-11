@@ -1,0 +1,1454 @@
+/*
+ * Ajustes neutrales y responsivos del módulo. Bootstrap conserva el control
+ * de la composición, tipografía, espaciado, botones, formularios y colores.
+ */
+[data-recruitment-root] {
+    --recruitment-border: var(--bs-border-color, #d9dee3);
+    --recruitment-primary: #304d91;
+    --recruitment-dark: #243b66;
+    --recruitment-surface: #ffffff;
+    --recruitment-shadow: 0 .2rem .7rem rgba(67, 89, 113, .10);
+    --recruitment-radius: .85rem;
+}
+
+/* Identidad visual del módulo: conserva las utilidades Bootstrap y evita superficies planas. */
+[data-recruitment-root] .recruitment-page-header {
+    background: var(--recruitment-surface);
+    border: 1px solid rgba(48, 77, 145, .18);
+    border-left: .25rem solid var(--recruitment-primary);
+    border-radius: var(--recruitment-radius);
+    box-shadow: var(--recruitment-shadow);
+    padding: 1.1rem 1.25rem;
+}
+
+[data-recruitment-root] .recruitment-page-header h4 {
+    color: #344054;
+}
+
+[data-recruitment-root] .card {
+    border-color: #e1e7ef;
+    border-radius: var(--recruitment-radius);
+    box-shadow: var(--recruitment-shadow);
+}
+
+[data-recruitment-root] .card-header {
+    background: var(--recruitment-surface);
+    border-bottom-color: #e7ebf1;
+    padding: 1rem 1.25rem;
+}
+
+[data-recruitment-root] .recruitment-profile-switcher {
+    border: 0;
+}
+
+[data-recruitment-root] .recruitment-tabs .nav-link {
+    border-radius: .7rem;
+    font-weight: 600;
+}
+
+[data-recruitment-root] .recruitment-metric-card {
+    border-left: .25rem solid var(--recruitment-primary);
+}
+
+/* En Asignaciones, las métricas actúan como filtros, igual que Prospectos. */
+[data-recruitment-root] button.recruitment-metric-card {
+    appearance: none;
+    background: var(--recruitment-surface);
+    color: inherit;
+    padding: 0;
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+}
+
+[data-recruitment-root] button.recruitment-metric-card:hover,
+[data-recruitment-root] button.recruitment-metric-card:focus-visible {
+    box-shadow: 0 .45rem 1rem rgba(48, 77, 145, .14);
+    outline: 0;
+    transform: translateY(-2px);
+}
+
+/* Mi Día toma la jerarquía visual de Estadísticas de Capital Humano,
+   conservando las tarjetas y rejillas propias de Bootstrap. */
+[data-recruitment-root] .recruitment-today-loading {
+    background: var(--recruitment-surface);
+    border: 1px solid var(--recruitment-border);
+    border-radius: var(--recruitment-radius);
+    box-shadow: var(--recruitment-shadow);
+    min-height: 0;
+    margin-inline: auto;
+    padding: .75rem 1rem;
+    width: fit-content;
+}
+
+[data-recruitment-root] .recruitment-today-header {
+    align-items: center;
+    background: var(--recruitment-surface);
+    border: 0;
+    box-shadow: -7px 8px 16px rgba(31, 49, 75, .13);
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    padding: 1.15rem 1.25rem;
+}
+
+[data-recruitment-root] .recruitment-overline,
+[data-recruitment-root] .recruitment-kpi-label {
+    color: var(--bs-secondary-color, #697a8d);
+    font-size: .71rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+[data-recruitment-root] .recruitment-today-kpi {
+    border-left: .25rem solid var(--sparta-metric-color, var(--recruitment-primary));
+    min-height: 8rem;
+}
+
+[data-recruitment-root] .recruitment-today-kpi .card-body {
+    min-height: 8rem;
+    padding: 1rem;
+}
+
+[data-recruitment-root] .recruitment-kpi-value {
+    color: #2f3f59;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: .55rem 0;
+}
+
+[data-recruitment-root] .recruitment-today .sparta-metric-card--primary { --sparta-metric-color: #304d91; }
+[data-recruitment-root] .recruitment-today .sparta-metric-card--success { --sparta-metric-color: #198754; }
+[data-recruitment-root] .recruitment-today .sparta-metric-card--info { --sparta-metric-color: #0dcaf0; }
+[data-recruitment-root] .recruitment-today .sparta-metric-card--warning { --sparta-metric-color: #ffab00; }
+
+[data-recruitment-root] .recruitment-metric-card:nth-child(2n) {
+    border-left-color: var(--bs-success, #71dd37);
+}
+
+/* Las métricas de Asignaciones funcionan como los filtros de Prospectos. */
+[data-recruitment-root] button.recruitment-metric-card {
+    appearance: none;
+    background: var(--recruitment-surface);
+    color: inherit;
+    padding: 0;
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+}
+
+[data-recruitment-root] button.recruitment-metric-card:hover,
+[data-recruitment-root] button.recruitment-metric-card:focus-visible {
+    box-shadow: 0 .45rem 1rem rgba(48, 77, 145, .14);
+    outline: 0;
+    transform: translateY(-2px);
+}
+
+[data-recruitment-root] .recruitment-table-card {
+    overflow: hidden;
+}
+
+/* El compositor conserva encabezado y acciones dentro de la ventana. */
+#campaignComposerModal .modal-dialog {
+    height: calc(100dvh - 2rem);
+    margin: 1rem auto;
+    max-width: min(960px, calc(100vw - 2rem));
+}
+
+#campaignComposerModal .modal-content {
+    height: 100%;
+    max-height: 100%;
+    overflow: hidden;
+}
+
+#campaignComposerModal .modal-content > form {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    height: 100%;
+    min-height: 0;
+}
+
+#campaignComposerModal .modal-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+@media (max-width: 767.98px) {
+    #campaignComposerModal .modal-dialog {
+        height: calc(100dvh - 1rem);
+        margin: .5rem;
+        max-width: calc(100vw - 1rem);
+    }
+}
+
+[data-recruitment-root] .recruitment-table-card .table > :not(caption) > * > * {
+    border-bottom-color: #e7ebf1;
+}
+
+[data-recruitment-root] .recruitment-table-card .table thead th {
+    color: #475467;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .025em;
+    text-transform: uppercase;
+}
+
+[data-recruitment-root] .btn {
+    border-radius: .7rem;
+    font-weight: 600;
+}
+
+[data-recruitment-root] .recruitment-card,
+[data-recruitment-root] .recruitment-table-card {
+    border-color: var(--recruitment-border);
+}
+
+[data-recruitment-root] .recruitment-table th,
+[data-recruitment-root] .recruitment-table td {
+    vertical-align: middle;
+}
+
+/* En Prospectos la ficha es la acción principal: debe permanecer visible antes
+   que columnas secundarias cuando DataTables adapte el ancho disponible. */
+[data-recruitment-root] .recruitment-prospect-action-cell {
+    min-width: 6.25rem;
+    white-space: nowrap;
+}
+
+[data-recruitment-root] .recruitment-prospect-open-btn {
+    min-width: 5.5rem;
+}
+
+[data-recruitment-root] .recruitment-add-vacancy-btn {
+    align-items: center;
+    background-color: var(--bs-success-text-emphasis, #0a3622);
+    border-color: var(--bs-success-text-emphasis, #0a3622);
+    border-radius: .7rem;
+    display: inline-flex;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+[data-recruitment-root] .recruitment-add-vacancy-btn:hover,
+[data-recruitment-root] .recruitment-add-vacancy-btn:focus {
+    background-color: var(--bs-success-text-emphasis, #0a3622);
+    border-color: var(--bs-success-text-emphasis, #0a3622);
+}
+
+/* Resumen independiente de la cola, homologado con las métricas de Auditoría. */
+[data-recruitment-root] .prospect-kpi-grid {
+    display: grid;
+    gap: .75rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin-bottom: 1rem;
+}
+
+[data-recruitment-root] .prospect-kpi {
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-left: 3px solid var(--bs-border-color);
+    border-radius: .55rem;
+    box-shadow: 0 4px 14px rgba(30, 41, 59, .04);
+    color: inherit;
+    cursor: pointer;
+    min-height: 5.2rem;
+    padding: .85rem .95rem;
+    text-align: left;
+    transition: transform .18s ease, box-shadow .18s ease;
+    width: 100%;
+}
+
+[data-recruitment-root] .prospect-kpi:hover,
+[data-recruitment-root] .prospect-kpi:focus-visible {
+    box-shadow: 0 8px 18px rgba(30, 41, 59, .09);
+    outline: 0;
+    transform: translateY(-2px);
+}
+
+[data-recruitment-root] .prospect-kpi.active {
+    box-shadow: 0 4px 14px rgba(30, 41, 59, .04);
+}
+
+[data-recruitment-root] .prospect-kpi-label {
+    color: var(--bs-secondary-color, #667085);
+    display: block;
+    font-size: .7rem;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: .025em;
+    text-transform: uppercase;
+}
+
+[data-recruitment-root] .prospect-kpi .sparta-metric-counter {
+    color: #1f2937;
+    display: block;
+    font-size: 1.55rem;
+    font-weight: 900;
+    line-height: 1.15;
+    margin-top: .28rem;
+}
+
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--primary { background:#fff; border-color:var(--bs-primary-border-subtle); border-left-color:var(--bs-primary); }
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--info { background:#fff; border-color:var(--bs-info-border-subtle); border-left-color:var(--bs-info); }
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--warning { background:#fff; border-color:var(--bs-warning-border-subtle); border-left-color:var(--bs-warning); }
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--danger { background:#fff; border-color:var(--bs-danger-border-subtle); border-left-color:var(--bs-danger); }
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--primary .sparta-metric-counter { color:var(--bs-primary-text-emphasis); }
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--info .sparta-metric-counter { color:var(--bs-info-text-emphasis); }
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--warning .sparta-metric-counter { color:var(--bs-warning-text-emphasis); }
+[data-recruitment-root] .prospect-kpi.sparta-metric-card--danger .sparta-metric-counter { color:var(--bs-danger-text-emphasis); }
+
+/* Campañas conserva la misma jerarquía visual de Prospectos, con tarjetas blancas no interactivas. */
+[data-recruitment-root] .campaign-kpi-grid {
+    display: grid;
+    gap: .75rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-bottom: 1rem;
+}
+
+[data-recruitment-root] .campaign-kpi {
+    background: #fff;
+    border: 1px solid var(--bs-border-color, #d9dee3);
+    border-left: 3px solid var(--sparta-metric-color, var(--bs-primary));
+    border-radius: .55rem;
+    box-shadow: 0 2px 6px rgba(67, 89, 113, .06);
+    min-height: 5.2rem;
+    padding: .85rem .95rem;
+}
+
+[data-recruitment-root] .campaign-kpi-label {
+    color: var(--bs-secondary-color, #667085);
+    display: block;
+    font-size: .78rem;
+    font-weight: 900;
+    line-height: 1.15;
+    text-transform: uppercase;
+}
+
+[data-recruitment-root] .campaign-kpi .sparta-metric-counter {
+    color: #1f2937;
+    display: block;
+    font-size: 1.55rem;
+    font-weight: 900;
+    line-height: 1.15;
+    margin-top: .28rem;
+}
+
+[data-recruitment-root] .campaign-kpi small {
+    color: var(--bs-secondary-color, #667085);
+    display: block;
+    font-size: .78rem;
+    line-height: 1.2;
+    margin-top: .25rem;
+}
+
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--primary { --sparta-metric-color: #253858; }
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--warning { --sparta-metric-color: #ffab00; }
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--info { --sparta-metric-color: #03c3ec; }
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--success { --sparta-metric-color: #71dd37; }
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--primary .sparta-metric-counter { color: #253858; }
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--warning .sparta-metric-counter { color: #805600; }
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--info .sparta-metric-counter { color: #026477; }
+[data-recruitment-root] .campaign-kpi.sparta-metric-card--success .sparta-metric-counter { color: #2d6a13; }
+
+/* Métricas de canal: un conteo no se representa como barra de avance. */
+[data-recruitment-root] .campaign-insight-card {
+    border-color: #dfe7ee;
+    box-shadow: 0 4px 15px rgba(24, 48, 74, .045);
+}
+
+[data-recruitment-root] .campaign-insight-card .card-header {
+    background: #fbfcfd;
+    border-bottom-color: #dfe7ee;
+    padding: .85rem 1rem;
+}
+
+[data-recruitment-root] .campaign-insight-card .card-header h5 {
+    color: #1e3147;
+    font-weight: 700;
+}
+
+[data-recruitment-root] .campaign-insight-card .card-header h5 i { color: #305b84; }
+
+[data-recruitment-root] .campaign-insight-overline {
+    color: #64748b;
+    display: block;
+    font-size: .66rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    margin-bottom: .15rem;
+    text-transform: uppercase;
+}
+
+[data-recruitment-root] .campaign-insight-total {
+    background: #fff3cd;
+    border-radius: 999px;
+    color: #795400;
+    flex: 0 0 auto;
+    font-size: .75rem;
+    font-weight: 800;
+    padding: .38rem .62rem;
+    white-space: nowrap;
+}
+
+[data-recruitment-root] .campaign-channel-donut-layout {
+    align-items: center;
+    display: grid;
+    gap: 1.15rem;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+}
+
+[data-recruitment-root] .campaign-channel-donut {
+    align-items: center;
+    border-radius: 50%;
+    display: flex;
+    height: 9.5rem;
+    justify-content: center;
+    margin-inline: auto;
+    position: relative;
+    width: 9.5rem;
+}
+
+[data-recruitment-root] .campaign-channel-donut-core {
+    align-items: center;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1px #edf1f5;
+    display: flex;
+    flex-direction: column;
+    height: 6.55rem;
+    justify-content: center;
+    width: 6.55rem;
+}
+
+[data-recruitment-root] .campaign-channel-donut-core strong {
+    color: #1e3147;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+[data-recruitment-root] .campaign-channel-donut-core span {
+    color: #64748b;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .07em;
+    margin-top: .3rem;
+    text-transform: uppercase;
+}
+
+/* En modo oscuro, estas superficies se construyen fuera de .card y por ello
+   requieren su propia superficie. Conserva los acentos de estado sin dejar
+   paneles claros ni texto de bajo contraste. */
+body.dark-mode [data-recruitment-root] .recruitment-page-header,
+body.dark-mode [data-recruitment-root] .timeline-event,
+body.dark-mode [data-recruitment-root] .prospect-kpi,
+body.dark-mode [data-recruitment-root] .campaign-kpi,
+body.dark-mode [data-recruitment-root] .campaign-channel-donut-core {
+    background: rgba(30, 41, 59, .88) !important;
+    border-color: #334155 !important;
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode [data-recruitment-root] .recruitment-page-header {
+    border-left-color: #60a5fa !important;
+}
+
+body.dark-mode [data-recruitment-root] .recruitment-page-header h4,
+body.dark-mode [data-recruitment-root] .prospect-kpi .sparta-metric-counter,
+body.dark-mode [data-recruitment-root] .campaign-kpi .sparta-metric-counter,
+body.dark-mode [data-recruitment-root] .campaign-channel-donut-core strong {
+    color: #f8fafc !important;
+}
+
+body.dark-mode [data-recruitment-root] .campaign-insight-total {
+    background: #5c4100 !important;
+    color: #ffe7a3 !important;
+}
+
+body.dark-mode [data-recruitment-root] .recruitment-today-loading {
+    background: rgba(30, 41, 59, .88) !important;
+    border-color: #334155 !important;
+    box-shadow: 0 .45rem 1rem rgba(0, 0, 0, .18) !important;
+}
+
+body.dark-mode #recruitmentDetailModal .recruitment-vacancy-summary {
+    background: rgba(51, 65, 85, .92) !important;
+    border: 1px solid #475569 !important;
+    color: #f8fafc !important;
+}
+
+body.dark-mode #recruitmentDetailModal .recruitment-vacancy-summary .text-muted {
+    color: #cbd5e1 !important;
+}
+
+/* El formulario de alta crea paneles auxiliares con bg-body-tertiary después
+   de cargar el tema. Se declaran explícitamente para el modo oscuro. */
+body.dark-mode #newVacancyModal .bg-body-tertiary {
+    background: #263548 !important;
+    border-color: #475569 !important;
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode #newVacancyModal .bg-body-tertiary .text-muted {
+    color: #cbd5e1 !important;
+}
+
+body.dark-mode #newVacancyModal .btn-close {
+    background-color: transparent !important;
+    filter: invert(1) grayscale(1) brightness(1.8) !important;
+}
+
+body.dark-mode [data-recruitment-root] .campaign-channel-donut-core {
+    box-shadow: inset 0 0 0 1px #475569 !important;
+}
+
+body.dark-mode [data-recruitment-root] .campaign-channel-donut-core span,
+body.dark-mode [data-recruitment-root] .prospect-kpi-label,
+body.dark-mode [data-recruitment-root] .campaign-kpi-label,
+body.dark-mode [data-recruitment-root] .campaign-kpi small {
+    color: #cbd5e1 !important;
+}
+
+body.dark-mode [data-recruitment-root] .alert.alert-primary {
+    background: #1e3a5f !important;
+    border-color: #315a88 !important;
+    color: #dbeafe !important;
+}
+
+[data-recruitment-root] .campaign-channel-legend {
+    display: grid;
+    gap: .5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+[data-recruitment-root] .campaign-channel-legend li {
+    align-items: center;
+    border-bottom: 1px solid #edf1f5;
+    display: flex;
+    gap: .75rem;
+    justify-content: space-between;
+    min-width: 0;
+    padding-bottom: .5rem;
+}
+
+[data-recruitment-root] .campaign-channel-legend li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+[data-recruitment-root] .campaign-channel-legend-name {
+    align-items: center;
+    color: #1e3147;
+    display: flex;
+    font-size: .84rem;
+    font-weight: 700;
+    gap: .5rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+[data-recruitment-root] .campaign-channel-legend-name i {
+    border-radius: 50%;
+    flex: 0 0 .6rem;
+    height: .6rem;
+    width: .6rem;
+}
+
+[data-recruitment-root] .campaign-channel-legend-value { flex: 0 0 auto; text-align: right; }
+[data-recruitment-root] .campaign-channel-legend-value strong { color: #253858; display: block; font-size: 1rem; line-height: 1; }
+[data-recruitment-root] .campaign-channel-legend-value small { color: #64748b; display: block; font-size: .68rem; margin-top: .18rem; white-space: nowrap; }
+
+[data-recruitment-root] .campaign-success-description {
+    color: #64748b;
+    font-size: .75rem;
+    margin: 0 0 .25rem;
+}
+
+[data-recruitment-root] .campaign-success-scatter { min-height: 250px; }
+
+[data-recruitment-root] .campaign-success-key {
+    border-top: 1px solid #edf1f5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem .75rem;
+    margin-top: .2rem;
+    padding-top: .65rem;
+}
+
+[data-recruitment-root] .campaign-success-key span {
+    align-items: center;
+    color: #48576b;
+    display: inline-flex;
+    font-size: .7rem;
+    font-weight: 700;
+    gap: .35rem;
+    max-width: 100%;
+}
+
+[data-recruitment-root] .campaign-success-key i {
+    border-radius: 50%;
+    flex: 0 0 .55rem;
+    height: .55rem;
+    width: .55rem;
+}
+
+.campaign-success-tooltip { min-width: 11.5rem; padding: .65rem .75rem; }
+.campaign-success-tooltip strong { color: #1e3147; display: block; font-size: .78rem; margin-bottom: .45rem; }
+.campaign-success-tooltip span { color: #64748b; display: block; font-size: .72rem; line-height: 1.55; }
+.campaign-success-tooltip b { color: #253858; }
+
+/* Controles DataTables homologados con Gestión de Personal. */
+[data-recruitment-root] .recruitment-table-card .dataTables_wrapper {
+    padding: 1rem 1.25rem 1.25rem;
+}
+
+[data-recruitment-root] .recruitment-table-card .dataTables_wrapper .dataTables_length,
+[data-recruitment-root] .recruitment-table-card .dataTables_wrapper .dataTables_filter {
+    margin-bottom: 1rem;
+}
+
+[data-recruitment-root] .recruitment-table-card .dataTables_wrapper .dataTables_filter input,
+[data-recruitment-root] .recruitment-table-card .dataTables_wrapper .dataTables_length select {
+    border-color: var(--recruitment-border);
+    border-radius: .55rem;
+}
+
+[data-recruitment-root] .recruitment-table-card .dataTables_wrapper .dataTables_info {
+    color: var(--bs-secondary-color, #697a8d);
+    font-size: .85rem;
+}
+
+/* Alta de prospectos: ventana centrada y contenida, nunca panel lateral. */
+#prospectCreateModal {
+    padding-left: 0 !important;
+}
+
+#prospectCreateModal .modal-dialog {
+    width: min(52rem, calc(100vw - 2rem));
+    max-width: 52rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#prospectCreateModal .modal-content {
+    max-height: calc(100dvh - 2rem);
+}
+
+.recruitment-prospect-modal .modal-dialog {
+    width: min(72rem, calc(100vw - 2rem));
+    max-width: 72rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* La ficha se abre como diálogo, nunca como panel lateral. */
+.recruitment-prospect-modal.show {
+    display: grid !important;
+    place-items: center;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.recruitment-prospect-modal.show .modal-dialog {
+    margin: 0;
+}
+
+.recruitment-prospect-modal .modal-body {
+    background: #f8f9fb;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.recruitment-prospect-modal .modal-content {
+    max-height: calc(100dvh - 2rem);
+}
+
+.recruitment-prospect-modal .modal-footer {
+    position: relative;
+    z-index: 1;
+    gap: .5rem;
+    padding: .8rem 1rem;
+    background: var(--bs-body-bg, #fff);
+    border-top: 1px solid var(--recruitment-border);
+    box-shadow: 0 -.35rem .9rem rgba(15, 23, 42, .06);
+}
+
+.recruitment-prospect-modal .modal-footer .btn {
+    min-width: 8rem;
+}
+
+/* SweetAlert de asignación debe cubrir ficha y backdrop de Bootstrap. */
+.swal2-container.recruitment-swal-over-modal {
+    /* dark-mode.css eleva los modales a 9999; la confirmación debe superarlos. */
+    z-index: 10000 !important;
+}
+
+body.dark-mode .recruitment-prospect-modal .modal-footer {
+    background: #0f172a;
+    border-top-color: #334155;
+}
+
+@media (max-width: 575.98px) {
+    .recruitment-prospect-modal .modal-footer .btn {
+        flex: 1 1 calc(50% - .25rem);
+        min-width: 0;
+    }
+}
+
+.recruitment-prospect-modal .prospect-detail-card {
+    background: var(--bs-body-bg, #fff);
+    border: 1px solid var(--recruitment-border);
+    border-radius: .75rem;
+    padding: 1rem;
+}
+
+.recruitment-prospect-modal .modal-body,
+.recruitment-prospect-modal .modal-body * { font-family: inherit; }
+.prospect-personal-card { background: var(--bs-body-bg,#fff); border: 1px solid var(--recruitment-border); border-radius: .75rem; padding: 1.15rem; }
+.prospect-section-eyebrow { display:block; margin-bottom:.2rem; color:var(--bs-primary,#2563eb); font-size:.72rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; }
+.prospect-personal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(12rem,1fr)); gap:.75rem 1rem; }
+.prospect-personal-data { display:flex; gap:.55rem; align-items:flex-start; min-width:0; }
+.prospect-personal-data > i { color:var(--bs-primary,#2563eb); font-size:1.15rem; margin-top:.1rem; }
+.prospect-personal-data small { display:block; color:var(--bs-secondary-color,#6b7280); font-size:.72rem; font-weight:600; letter-spacing:.02em; text-transform:uppercase; }
+.prospect-personal-data strong { display:block; font-size:.9rem; font-weight:600; overflow-wrap:anywhere; }
+.prospect-evaluation-panel h6 { color:inherit; font-size:1rem; font-weight:700; }
+.prospect-body-copy { color:inherit; font-size:.92rem; font-weight:400; line-height:1.55; }
+.prospect-body-copy p { color:inherit; font-size:inherit; font-weight:inherit; line-height:inherit; margin:0 0 .85rem; }
+.prospect-body-copy strong { color:inherit; font-size:inherit; font-weight:700; }
+.recruitment-pdf-modal .modal-content { height:min(88vh,900px); }
+.recruitment-pdf-canvas { height:72vh; overflow:auto; padding:2rem; background:#eef1f5; text-align:center; }
+.recruitment-pdf-canvas canvas { display:block; margin:0 auto 1rem; max-width:100%; height:auto; background:#fff; box-shadow:0 .25rem 1rem rgba(15,23,42,.18); }
+.recruitment-pdf-state { display:flex; min-height:100%; align-items:center; justify-content:center; color:var(--bs-secondary-color,#64748b); }
+
+body.dark-mode .recruitment-prospect-modal .modal-body {
+    background: #111827 !important;
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode .recruitment-prospect-modal .prospect-detail-card {
+    background: #0f172a !important;
+    border-color: #334155 !important;
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode .recruitment-prospect-modal .prospect-detail-card .text-muted {
+    color: #94a3b8 !important;
+}
+
+body.dark-mode .recruitment-prospect-modal .table {
+    --bs-table-bg: #1e293b;
+    --bs-table-color: #e2e8f0;
+    --bs-table-border-color: #334155;
+}
+
+/* Barra de trabajo de Prospectos: el buscador no debe comprimir los filtros. */
+[data-recruitment-root] .prospect-toolbar {
+    align-items: center;
+    display: grid;
+    gap: .75rem;
+    grid-template-columns: minmax(18rem, 1fr) minmax(0, auto);
+}
+
+[data-recruitment-root] .prospect-search {
+    min-width: 0;
+}
+
+[data-recruitment-root] .prospect-filter-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    padding: .125rem;
+}
+
+[data-recruitment-root] .prospect-filter-group {
+    display: inline-flex;
+    min-width: max-content;
+}
+
+[data-recruitment-root] .prospect-filter-group .btn {
+    align-items: center;
+    display: inline-flex;
+    gap: .2rem;
+    justify-content: center;
+    min-height: 2.55rem;
+    padding-inline: .85rem;
+    white-space: nowrap;
+    word-break: normal;
+}
+
+@media (max-width: 991.98px) {
+    [data-recruitment-root] .prospect-kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    [data-recruitment-root] .campaign-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    [data-recruitment-root] .prospect-toolbar {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    [data-recruitment-root] .prospect-filter-scroll {
+        padding-bottom: .35rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    [data-recruitment-root] .prospect-kpi-grid {
+        gap: .75rem;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    [data-recruitment-root] .prospect-kpi {
+        min-height: 5.2rem;
+        padding: .85rem;
+    }
+
+    [data-recruitment-root] .prospect-kpi:first-child {
+        grid-column: span 2;
+    }
+
+    [data-recruitment-root] .campaign-kpi {
+        min-height: 5.2rem;
+        padding: .85rem;
+    }
+
+    [data-recruitment-root] .campaign-channel-donut-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    [data-recruitment-root] .campaign-channel-legend {
+        max-width: 22rem;
+        width: 100%;
+        margin-inline: auto;
+    }
+}
+
+[data-recruitment-root] .card-header > *,
+[data-recruitment-root] .card-body > * {
+    min-width: 0;
+}
+
+[data-recruitment-root] .card-header,
+[data-recruitment-root] .card-body,
+[data-recruitment-root] .list-group-item {
+    overflow-wrap: anywhere;
+}
+
+[data-recruitment-root] .recruitment-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    justify-content: flex-end;
+}
+
+[data-recruitment-root] .recruitment-insight-label {
+    flex: 0 0 8.5rem;
+}
+
+[data-recruitment-root] .recruitment-metric-card .card-body {
+    min-height: 7.5rem;
+}
+
+/* Tarjetas de canal para distinguir la bandeja de Reclutamiento de las bandejas generales. */
+[data-recruitment-root] .recruitment-channel-card {
+    border-color: var(--recruitment-border);
+    border-left: .25rem solid var(--recruitment-primary);
+    transition: box-shadow .18s ease, transform .18s ease;
+}
+
+[data-recruitment-root] .recruitment-channel-card .card-body {
+    min-height: 5.25rem;
+}
+
+[data-recruitment-root] .recruitment-channel-card:hover {
+    box-shadow: 0 .45rem 1rem rgba(48, 77, 145, .14);
+    transform: translateY(-2px);
+}
+
+[data-recruitment-root] [data-channel-card="whatsapp"] { border-left-color: var(--bs-success, #198754); }
+[data-recruitment-root] [data-channel-card="facebook"] { border-left-color: var(--bs-primary, #0d6efd); }
+[data-recruitment-root] [data-channel-card="instagram"] { border-left-color: var(--bs-danger, #dc3545); }
+
+[data-recruitment-root] .recruitment-message-card {
+    border-color: var(--recruitment-border);
+    overflow: hidden;
+}
+
+[data-recruitment-root] #conversationMessages {
+    min-height: 18rem;
+    max-height: 32rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-behavior: auto;
+}
+
+/* Burbujas propias para no depender de los colores claros de bg-label en modo oscuro. */
+[data-recruitment-root] .message-bubble {
+    color: #172033;
+}
+
+[data-recruitment-root] .message-bubble-in {
+    background: #eef2f7;
+    border: 1px solid #d9e1ec;
+}
+
+[data-recruitment-root] .message-bubble-out {
+    background: #dbeafe;
+    border: 1px solid #bfdbfe;
+}
+
+body.dark-mode [data-recruitment-root] .message-bubble-in {
+    background: #334155;
+    border-color: #475569;
+    color: #f1f5f9;
+}
+
+body.dark-mode [data-recruitment-root] .message-bubble-out {
+    background: #1e4f8b;
+    border-color: #3b82c4;
+    color: #eff6ff;
+}
+
+[data-recruitment-root] .recruitment-message-card #messageThreads .list-group-item {
+    border-left: .2rem solid transparent;
+    padding: .9rem 1rem;
+}
+
+[data-recruitment-root] .recruitment-message-card #messageThreads .list-group-item.active {
+    background: rgba(var(--bs-primary-rgb), .08);
+    border-left-color: var(--bs-primary);
+    color: var(--bs-body-color);
+}
+
+.recruitment-modal .white-space-pre-line {
+    min-height: 9rem;
+    overflow-wrap: anywhere;
+    white-space: pre-line;
+}
+
+.recruitment-modal .modal-header,
+.recruitment-modal .modal-footer {
+    flex-shrink: 0;
+}
+
+/* El formulario conserva encabezado y acciones disponibles dentro del alto de la ventana. */
+#newVacancyModal .modal-dialog {
+    height: calc(100dvh - 2rem);
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+
+#newVacancyModal .modal-content {
+    overflow: hidden;
+    max-height: calc(100dvh - 2rem);
+}
+
+#newVacancyModal form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+}
+
+#newVacancyModal .modal-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+/* Detalle de vacante: transforma el resumen plano en bloques legibles sin
+   intervenir en sus datos, acciones ni eventos. */
+#recruitmentDetailModal .modal-dialog {
+    max-width: min(46rem, calc(100vw - 2rem));
+}
+
+#recruitmentDetailModal .modal-content {
+    border: 0;
+    border-radius: 1rem;
+    box-shadow: 0 .75rem 2rem rgba(67, 89, 113, .22);
+    overflow: hidden;
+}
+
+#recruitmentDetailModal .modal-header {
+    align-items: flex-start;
+    border-bottom: 1px solid #e7ebf1;
+    padding: 1.25rem 1.5rem;
+}
+
+#recruitmentDetailModal .modal-body {
+    padding: 1.5rem;
+}
+
+#recruitmentDetailContent > .d-flex:first-child {
+    align-items: flex-start !important;
+    gap: 1rem;
+    margin-bottom: 1.5rem !important;
+}
+
+#recruitmentDetailContent h5 {
+    color: #344054;
+    font-size: 1.25rem;
+    line-height: 1.35;
+}
+
+#recruitmentDetailContent > .row.g-3:not(.mt-1) > [class*="col-"] > .border.rounded {
+    background: #fbfcfe;
+    border-color: #dfe6ee !important;
+    border-radius: .9rem !important;
+    padding: 1rem !important;
+}
+
+#recruitmentDetailContent > .row.g-3:not(.mt-1) strong,
+#recruitmentDetailContent .row.g-3.mt-1 strong {
+    color: #2f3743;
+    display: block;
+    font-size: 1rem;
+    line-height: 1.35;
+}
+
+#recruitmentDetailContent .row.g-3.mt-1 {
+    margin-top: .5rem !important;
+}
+
+#recruitmentDetailContent .row.g-3.mt-1 > [class*="col-"] {
+    padding-top: .75rem;
+}
+
+#recruitmentDetailContent .row.g-3.mt-1 > .col-12 {
+    border-top: 1px solid #edf0f4;
+    margin-top: .5rem;
+    padding-top: 1rem;
+}
+
+#recruitmentDetailContent .row.g-3.mt-1 p {
+    color: #3d4856;
+    line-height: 1.55;
+    margin-top: .25rem;
+}
+
+#recruitmentDetailContent .mt-4.d-flex.flex-wrap {
+    border-top: 1px solid #edf0f4;
+    gap: .75rem !important;
+    margin-top: 1.5rem !important;
+    padding-top: 1.25rem;
+}
+
+#recruitmentDetailContent .mt-4.border-top {
+    margin-top: 1.5rem !important;
+    padding-top: 1.25rem !important;
+}
+
+#recruitmentDetailContent .list-group-item {
+    background: #fbfcfe;
+    border-color: #e7ebf1;
+    line-height: 1.5;
+    padding: .9rem 0;
+}
+
+@media (max-width: 767.98px) {
+    #recruitmentDetailModal .modal-dialog {
+        max-width: none;
+    }
+
+    #recruitmentDetailModal .modal-header,
+    #recruitmentDetailModal .modal-body {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    #recruitmentDetailContent > .d-flex:first-child {
+        flex-wrap: wrap;
+    }
+
+    #recruitmentDetailContent .mt-4.d-flex.flex-wrap .btn {
+        flex: 1 1 100%;
+    }
+}
+
+/* La muestra generada debe caber dentro del modal sin ocultar su resultado. */
+.recruitment-modal#facebookDirectModal .modal-dialog,
+.recruitment-modal#facebookDirectModal .modal-content {
+    max-height: calc(100dvh - 2rem);
+}
+
+.recruitment-modal#facebookDirectModal .modal-body {
+    overflow-y: auto;
+}
+
+#facebookDirectGeneratedPreview {
+    min-height: 4.5rem;
+}
+
+#facebookDirectGeneratedPreview img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: min(42vh, 25rem);
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+@media (max-width: 767.98px) {
+    [data-recruitment-root] {
+        padding-left: .75rem;
+        padding-right: .75rem;
+    }
+
+    [data-recruitment-root] .card-header,
+    [data-recruitment-root] .card-body {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    [data-recruitment-root] .input-group {
+        width: 100% !important;
+    }
+
+    [data-recruitment-root] .card-header .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    [data-recruitment-root] .card-header .btn-group .btn {
+        flex: 1 1 auto;
+    }
+
+    [data-recruitment-root] .recruitment-profile-switcher .btn-group {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    [data-recruitment-root] .recruitment-profile-switcher .btn-group .btn:last-child {
+        grid-column: span 2;
+    }
+
+    [data-recruitment-root] .recruitment-page-header {
+        padding: 1rem;
+    }
+
+    [data-recruitment-root] .recruitment-today-header {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    [data-recruitment-root] .recruitment-today-header > .btn {
+        width: 100%;
+    }
+
+    [data-recruitment-root] .recruitment-page-header > div:last-child,
+    [data-recruitment-root] .recruitment-page-header > div:last-child .btn {
+        width: 100%;
+    }
+
+    [data-recruitment-root] .recruitment-page-header > div:last-child {
+        display: grid !important;
+        grid-template-columns: 1fr;
+    }
+
+    [data-recruitment-root] .recruitment-channel-card .card-body {
+        min-height: auto;
+    }
+
+    [data-recruitment-root] .recruitment-tabs {
+        overflow-x: auto;
+        flex-wrap: nowrap !important;
+        padding-bottom: .25rem;
+    }
+
+    [data-recruitment-root] .recruitment-tabs .nav-item,
+    [data-recruitment-root] .recruitment-tabs .nav-link {
+        white-space: nowrap;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive {
+        overflow: visible !important;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive:has([data-recruitment-datatable]) {
+        overflow-x: auto !important;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]),
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) tbody,
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) tr,
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) td {
+        display: block;
+        width: 100%;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) tr {
+        background: var(--bs-body-bg, #fff);
+        border-bottom: 1px solid var(--recruitment-border);
+        padding: .5rem 0;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) td {
+        box-sizing: border-box;
+        border: 0;
+        min-height: 2.25rem;
+        padding: .45rem 1rem .45rem 48%;
+        position: relative;
+        text-align: left !important;
+        white-space: normal !important;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) td::before {
+        color: var(--bs-secondary-color, #697a8d);
+        content: attr(data-label);
+        font-size: .75rem;
+        font-weight: 600;
+        left: 1rem;
+        max-width: 43%;
+        overflow-wrap: break-word;
+        position: absolute;
+        text-transform: uppercase;
+        top: .55rem;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) td[colspan] {
+        padding: 1.5rem 1rem;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) td[colspan]::before {
+        content: none;
+    }
+
+    [data-recruitment-root] .recruitment-actions {
+        justify-content: stretch;
+    }
+
+    [data-recruitment-root] .recruitment-actions .btn {
+        flex: 1 1 auto;
+    }
+
+    [data-recruitment-root] .recruitment-insight-label {
+        flex-basis: 6.5rem;
+    }
+
+    [data-recruitment-root] [data-recruitment-section="messages"] .border-end {
+        border-bottom: 1px solid var(--recruitment-border);
+        border-right: 0 !important;
+    }
+
+    [data-recruitment-root] #messageThreads {
+        max-height: 38vh;
+        overflow-y: auto;
+    }
+
+    [data-recruitment-root] #conversationMessages {
+        max-height: 42vh;
+        overflow-y: auto;
+    }
+
+    [data-recruitment-root] #messageForm {
+        flex-wrap: nowrap;
+    }
+
+    .recruitment-modal#campaignComposerModal .btn-group {
+        display: flex;
+        width: 100%;
+    }
+
+    .recruitment-modal#campaignComposerModal .btn-group > * {
+        flex: 1 1 50%;
+    }
+
+    .recruitment-modal .modal-dialog {
+        height: calc(100dvh - 1rem);
+        margin: .5rem;
+        max-width: none !important;
+    }
+
+    .recruitment-modal .modal-content {
+        max-height: calc(100dvh - 1rem) !important;
+    }
+
+    .recruitment-modal .modal-body {
+        overflow-y: auto !important;
+    }
+}
+
+.vacancy-position-search-group {
+    position: relative;
+}
+
+.vacancy-position-search-group .vacancy-position-clear {
+    position: absolute;
+    z-index: 4;
+    top: 50%;
+    right: .45rem;
+    width: 1.85rem;
+    height: 1.85rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--bs-secondary-color);
+    transform: translateY(-50%);
+}
+
+.vacancy-position-search-group .vacancy-position-clear:hover {
+    color: var(--bs-body-color);
+}
+
+.recruitment-criteria-group .input-group-text,
+.recruitment-criteria-group .form-control,
+.recruitment-criteria-group .btn {
+    border-color: var(--recruitment-border);
+}
+
+.recruitment-criteria-group .input-group-text {
+    border-radius: .375rem 0 0 .375rem !important;
+}
+
+.recruitment-criteria-group .form-control {
+    min-width: 0;
+    border-radius: 0 !important;
+}
+
+.recruitment-criteria-group .btn {
+    border-radius: 0 .375rem .375rem 0 !important;
+}
+
+.vacancy-criteria-list {
+    overflow: hidden;
+    border: 1px solid #4b6074;
+    border-radius: .375rem;
+    background: #1d2b3a;
+    color: #edf2f7;
+}
+
+.vacancy-criterion-row {
+    display: grid;
+    grid-template-columns: 2.7rem minmax(0, 1fr) 2.9rem;
+    min-height: 2.55rem;
+    background: #1d2b3a;
+}
+
+.vacancy-criterion-row + .vacancy-criterion-row {
+    border-top: 1px solid #4b6074;
+}
+
+.vacancy-criterion-index,
+.vacancy-criterion-remove {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #273a4d;
+    color: #cbd5e1;
+}
+
+.vacancy-criterion-index {
+    border-right: 1px solid #4b6074;
+    font-weight: 600;
+}
+
+.vacancy-criterion-text {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    padding: .5rem .8rem;
+}
+
+.vacancy-criterion-text input {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #edf2f7;
+}
+
+.vacancy-criterion-remove {
+    border: 0;
+    border-left: 1px solid #4b6074;
+    cursor: pointer;
+}
+
+.vacancy-criterion-remove:hover {
+    background: #512d37;
+    color: #ffb3bf;
+}
+
+[data-recruitment-root] .btn-success,
+.recruitment-modal .btn-success {
+    --bs-btn-bg: #146c43;
+    --bs-btn-border-color: #146c43;
+    --bs-btn-hover-bg: #0f5132;
+    --bs-btn-hover-border-color: #0f5132;
+    --bs-btn-active-bg: #0f5132;
+    --bs-btn-active-border-color: #0f5132;
+}
+
+[data-recruitment-root] .btn-outline-success,
+.recruitment-modal .btn-outline-success {
+    --bs-btn-color: #146c43;
+    --bs-btn-border-color: #146c43;
+    --bs-btn-hover-bg: #146c43;
+    --bs-btn-hover-border-color: #146c43;
+    --bs-btn-active-bg: #0f5132;
+    --bs-btn-active-border-color: #0f5132;
+}
+
+[data-recruitment-root] .gestion-personal-action {
+    min-height: 31px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 5px 7px;
+    border: 1px solid #b8c9e1 !important;
+    border-radius: 8px;
+    box-shadow: none;
+    font-size: .68rem;
+    font-weight: 650;
+    line-height: 1.1;
+    white-space: nowrap;
+    color: #697788 !important;
+    background: #edf3fb !important;
+    transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
+}
+
+[data-recruitment-root] .gestion-action-view {
+    background: #edf3fb !important;
+    border-color: #b8c9e1 !important;
+    color: #697788 !important;
+}
+
+[data-recruitment-root] .gestion-personal-action:hover,
+[data-recruitment-root] .gestion-personal-action:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(32, 54, 87, .10);
+    background: #e2ebf8 !important;
+    border-color: #94afd2 !important;
+    color: #596777 !important;
+}
+
+@media (max-width: 399.98px) {
+    [data-recruitment-root] .recruitment-profile-switcher .btn-group {
+        grid-template-columns: 1fr;
+    }
+
+    [data-recruitment-root] .recruitment-profile-switcher .btn-group .btn:last-child {
+        grid-column: auto;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) td {
+        padding-left: 45%;
+    }
+
+    [data-recruitment-root] .recruitment-table-responsive .recruitment-table:not([data-recruitment-datatable]) td::before {
+        max-width: 40%;
+    }
+}

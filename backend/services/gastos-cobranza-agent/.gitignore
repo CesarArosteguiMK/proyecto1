@@ -1,0 +1,20 @@
+node_modules/
+__pycache__/
+*.py[cod]
+
+# .env de esta carpeta se trackea en Git (ver excepción en raíz .gitignore) para despliegue automático.
+.env.local
+logs/
+# Estado runtime del proceso Node (toggle UI, dedupe correo, último auto-run); no versionar
+data/*
+!data/.gitkeep
+scripts/*.log
+reporte/*.txt
+reporte/*.xlsx
+!reporte/reporte_cobranza_EJEMPLO_preview.xlsx
+reporte/ec-uploads/*.xlsx
+reporte/descargo_estatus3/*.xlsx
+reporte/descargo_estatus3/*.tmp
+reporte/descargo_estatus3/guia_descargo.local.json
+reporte/descargo_estatus3/guia_descargo.*.bak
+reporte/historico/**/*.xlsx

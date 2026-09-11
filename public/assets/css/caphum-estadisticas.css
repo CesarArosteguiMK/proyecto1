@@ -1,0 +1,102 @@
+/* Estadísticas Capital Humano: capa visual local, sobria y sin alterar datos. */
+.ch-estadisticas {
+  --ch-ink: #1e3147;
+  --ch-muted: #64748b;
+  --ch-line: #dfe7ee;
+  --ch-surface: #ffffff;
+  --ch-soft: #f5f8fb;
+  --ch-primary: #305b84;
+  --ch-success: #26765f;
+}
+
+.ch-estadisticas .container-xxl { max-width: 1540px; }
+
+.ch-est-header {
+  background: linear-gradient(135deg, #fff 0%, #f4f8fb 100%);
+  border: 1px solid var(--ch-line);
+  border-left: 4px solid var(--ch-primary);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(24, 48, 74, .07);
+}
+
+.ch-est-header h4 { color: var(--ch-ink); letter-spacing: -.02em; }
+.ch-est-header .rounded-circle { background: #e9f0f7 !important; color: var(--ch-primary) !important; }
+
+.ch-est-filter-panel {
+  background: var(--ch-surface);
+  border: 1px solid var(--ch-line);
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(24, 48, 74, .045);
+  padding: 1rem 1.1rem;
+}
+
+.ch-estadisticas .form-control,
+.ch-estadisticas .form-select { border-color: #d4dee8; }
+.ch-estadisticas .form-control:focus,
+.ch-estadisticas .form-select:focus { border-color: #6c8daa; box-shadow: 0 0 0 .2rem rgba(48, 91, 132, .12); }
+
+.ch-est-loading {
+  align-items: center;
+  background: rgba(255,255,255,.88);
+  border-radius: inherit;
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  position: absolute;
+  z-index: 5;
+}
+
+.ch-est-kpi-card {
+  border: 1px solid var(--ch-line);
+  border-radius: 12px;
+  box-shadow: none;
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.ch-est-kpi-card:hover { box-shadow: 0 9px 20px rgba(24, 48, 74, .09); transform: translateY(-2px); }
+.ch-est-kpi-card .card-body { padding: 1rem !important; }
+.ch-est-kpi-card .badge.bg-label-warning { background: transparent !important; color: var(--ch-muted) !important; font-size: .7rem !important; letter-spacing: .08em !important; padding: 0 !important; text-align: left !important; text-transform: uppercase; }
+.ch-est-kpi-card--success { border-top: 3px solid var(--ch-success); }
+.ch-est-kpi-card--primary { border-top: 3px solid var(--ch-primary); }
+.ch-est-kpi-card--neutral { border-top: 3px solid #7b8794; }
+.ch-est-kpi-card--structure { border-top: 3px solid #7c6a9f; }
+
+.ch-estadisticas .card:not(.ch-est-kpi-card) {
+  border-color: var(--ch-line);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(24, 48, 74, .045);
+}
+.ch-estadisticas .card-header { background: #fbfcfd; border-bottom-color: var(--ch-line); }
+.ch-estadisticas .ch-mov-card { background: #f8fafc !important; border-color: var(--ch-line) !important; transition: background .18s ease, border-color .18s ease; }
+.ch-estadisticas .ch-mov-card:hover { background: #eef4f8 !important; border-color: #aebfce !important; }
+
+/* Resumen por compañía: las tarjetas permanecen sólidas, nunca transparentes. */
+.ch-estadisticas #chEstEmpresasCards .card {
+  background: #fff !important;
+  border-color: var(--ch-line) !important;
+  box-shadow: 0 4px 14px rgba(24, 48, 74, .045);
+}
+
+.ch-est-company-table .card-header h5 { color: var(--ch-ink); font-weight: 700; }
+.ch-est-company-table .card-header i { color: var(--ch-primary); }
+.ch-est-company-table table thead th {
+  background: #f8fafc;
+  border-bottom: 1px solid var(--ch-line);
+  color: var(--ch-muted);
+  font-size: .72rem;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ch-est-company-table .dataTables_wrapper { padding: 0; }
+.ch-est-company-table :is(.dataTables_length, .dataTables_filter) { margin: .9rem 1rem; }
+.ch-est-company-table :is(.dataTables_info, .dataTables_paginate) { margin: .75rem 1rem; }
+.ch-est-company-table .dataTables_filter input,
+.ch-est-company-table .dataTables_length select { border-color: #d4dee8; border-radius: .45rem; }
+
+@media (max-width: 767.98px) {
+  .ch-est-header { border-left-width: 3px; }
+  .ch-est-filter-panel { padding: .9rem; }
+  .ch-est-kpi-card .card-body { min-height: 142px; }
+}

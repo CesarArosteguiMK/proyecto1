@@ -1,0 +1,3787 @@
+/**
+ * Darknight
+ * Tema grafito/negro restringido a Pedro (persona 877) y, temporalmente,
+ * a Jose Alberto (persona 1).
+ *
+ * Conserva .dark-mode para que los componentes existentes sigan usando sus
+ * variantes oscuras. Esta segunda clase reemplaza la paleta slate/azul.
+ */
+
+html.dark-mode.darknight-mode {
+    color-scheme: dark;
+    background: #050506;
+}
+
+html.dark-mode.darknight-mode body,
+body.dark-mode.darknight-mode {
+    --dn-bg: #080809;
+    --dn-bg-deep: #030304;
+    --dn-surface: rgba(17, 17, 19, 0.86);
+    --dn-surface-strong: rgba(11, 11, 12, 0.96);
+    --dn-surface-soft: rgba(38, 38, 41, 0.68);
+    --dn-surface-hover: #303034;
+    --dn-border: rgba(255, 255, 255, 0.10);
+    --dn-border-strong: rgba(255, 255, 255, 0.18);
+    --dn-text: #f5f5f6;
+    --dn-text-secondary: #c7c7cb;
+    --dn-muted: #96969c;
+    --dn-disabled: #68686e;
+    --dn-accent: #e4e4e7;
+    --dn-accent-hover: #ffffff;
+    --dn-brand-lime: #c8d62b;
+    --dn-success: #4ade80;
+    --dn-warning: #fbbf24;
+    --dn-danger: #fb7185;
+    --dn-shadow: rgba(0, 0, 0, 0.58);
+
+    --bs-body-bg: var(--dn-bg);
+    --bs-body-color: var(--dn-text);
+    --bs-heading-color: #ffffff;
+    --bs-secondary-color: var(--dn-text-secondary);
+    --bs-secondary-bg: #1c1c1f;
+    --bs-tertiary-bg: #262629;
+    --bs-border-color: #343438;
+    --bs-link-color: #e4e4e7;
+    --bs-link-hover-color: #ffffff;
+    --bs-primary: #d4d4d8;
+    --bs-primary-rgb: 212, 212, 216;
+
+    background:
+        radial-gradient(circle at 82% 7%, rgba(255, 255, 255, 0.055), transparent 25%),
+        radial-gradient(circle at 14% 88%, rgba(255, 255, 255, 0.025), transparent 29%),
+        linear-gradient(145deg, #050506 0%, #0a0a0c 50%, #050506 100%) !important;
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode::before {
+    background-image: radial-gradient(circle, rgba(212, 212, 216, 0.105) 1px, transparent 1px) !important;
+    background-size: 25px 25px !important;
+    opacity: 0.56;
+}
+
+/* Shell principal y cristal */
+body.dark-mode.darknight-mode .layout-wrapper,
+body.dark-mode.darknight-mode .layout-container,
+body.dark-mode.darknight-mode .layout-page,
+body.dark-mode.darknight-mode .content-wrapper,
+body.dark-mode.darknight-mode .container-xxl,
+body.dark-mode.darknight-mode .container-fluid {
+    background-color: transparent !important;
+}
+
+body.dark-mode.darknight-mode .layout-menu,
+body.dark-mode.darknight-mode .layout-menu.menu,
+body.dark-mode.darknight-mode .menu {
+    background:
+        linear-gradient(180deg, rgba(18, 18, 20, 0.97), rgba(8, 8, 9, 0.97)) !important;
+    border-right: 1px solid var(--dn-border) !important;
+    box-shadow: 18px 0 55px rgba(0, 0, 0, 0.28), inset -1px 0 rgba(255, 255, 255, 0.025) !important;
+    -webkit-backdrop-filter: blur(22px) saturate(112%);
+    backdrop-filter: blur(22px) saturate(112%);
+}
+
+body.dark-mode.darknight-mode .layout-navbar {
+    background: rgba(14, 14, 16, 0.78) !important;
+    border: 1px solid var(--dn-border) !important;
+    box-shadow: 0 16px 45px rgba(0, 0, 0, 0.34), inset 0 1px rgba(255, 255, 255, 0.055) !important;
+    -webkit-backdrop-filter: blur(22px) saturate(115%);
+    backdrop-filter: blur(22px) saturate(115%);
+}
+
+body.dark-mode.darknight-mode .card,
+body.dark-mode.darknight-mode .modal-content,
+body.dark-mode.darknight-mode .offcanvas,
+body.dark-mode.darknight-mode .dropdown-menu,
+body.dark-mode.darknight-mode .popover,
+body.dark-mode.darknight-mode .list-group-item,
+body.dark-mode.darknight-mode .accordion-item {
+    background:
+        linear-gradient(145deg, rgba(28, 28, 31, 0.90), rgba(12, 12, 14, 0.94)) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow:
+        0 18px 44px rgba(0, 0, 0, 0.38),
+        inset 0 1px 0 rgba(255, 255, 255, 0.055) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(110%);
+    backdrop-filter: blur(20px) saturate(110%);
+}
+
+body.dark-mode.darknight-mode .card-header,
+body.dark-mode.darknight-mode .modal-header,
+body.dark-mode.darknight-mode .offcanvas-header,
+body.dark-mode.darknight-mode .popover-header,
+body.dark-mode.darknight-mode .accordion-button {
+    background: rgba(38, 38, 41, 0.74) !important;
+    border-color: var(--dn-border) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+}
+
+body.dark-mode.darknight-mode .card-body,
+body.dark-mode.darknight-mode .modal-body,
+body.dark-mode.darknight-mode .offcanvas-body,
+body.dark-mode.darknight-mode .accordion-body,
+body.dark-mode.darknight-mode .tab-content,
+body.dark-mode.darknight-mode .tab-pane {
+    background-color: transparent !important;
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode .card-footer,
+body.dark-mode.darknight-mode .modal-footer {
+    background: rgba(8, 8, 9, 0.48) !important;
+    border-color: var(--dn-border) !important;
+}
+
+/* Navegación */
+body.dark-mode.darknight-mode .menu-item .menu-link,
+body.dark-mode.darknight-mode .menu-sub .menu-link,
+body.dark-mode.darknight-mode .navbar .nav-link,
+body.dark-mode.darknight-mode .dropdown-item {
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode .menu-item .menu-link:hover,
+body.dark-mode.darknight-mode .menu-sub .menu-link:hover,
+body.dark-mode.darknight-mode .navbar .nav-link:hover,
+body.dark-mode.darknight-mode .dropdown-item:hover,
+body.dark-mode.darknight-mode .dropdown-item:focus {
+    background: rgba(255, 255, 255, 0.075) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .menu-item.active > .menu-link,
+body.dark-mode.darknight-mode .menu-item.open > .menu-link {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.045)) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.10) !important;
+    box-shadow: inset 3px 0 0 var(--dn-brand-lime), inset 0 1px rgba(255, 255, 255, 0.04) !important;
+}
+
+body.dark-mode.darknight-mode .menu-sub,
+body.dark-mode.darknight-mode .app-brand,
+body.dark-mode.darknight-mode .menu-inner {
+    background-color: transparent !important;
+}
+
+body.dark-mode.darknight-mode .menu-inner-shadow {
+    background: linear-gradient(#111113 38%, rgba(17, 17, 19, 0.72) 61%, rgba(17, 17, 19, 0)) !important;
+}
+
+body.dark-mode.darknight-mode .dropdown-menu {
+    background: rgba(16, 16, 18, 0.94) !important;
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode .dropdown-divider,
+body.dark-mode.darknight-mode hr {
+    border-color: var(--dn-border) !important;
+    opacity: 1;
+}
+
+/* Texto y acciones */
+body.dark-mode.darknight-mode h1,
+body.dark-mode.darknight-mode h2,
+body.dark-mode.darknight-mode h3,
+body.dark-mode.darknight-mode h4,
+body.dark-mode.darknight-mode h5,
+body.dark-mode.darknight-mode h6,
+body.dark-mode.darknight-mode .card-title,
+body.dark-mode.darknight-mode .modal-title,
+body.dark-mode.darknight-mode .offcanvas-title {
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode p,
+body.dark-mode.darknight-mode label,
+body.dark-mode.darknight-mode .card-text {
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .text-muted,
+body.dark-mode.darknight-mode small.text-muted,
+body.dark-mode.darknight-mode .form-text {
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode a,
+body.dark-mode.darknight-mode a:not(.btn),
+body.dark-mode.darknight-mode .text-primary {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode a:hover,
+body.dark-mode.darknight-mode a:not(.btn):hover {
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .btn-primary,
+body.dark-mode.darknight-mode .btn-outline-primary:hover,
+body.dark-mode.darknight-mode .page-item.active .page-link,
+body.dark-mode.darknight-mode .nav-pills .nav-link.active {
+    background: linear-gradient(145deg, #52525b, #303036) !important;
+    border-color: #66666f !important;
+    color: #ffffff !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.30), inset 0 1px rgba(255, 255, 255, 0.10) !important;
+}
+
+body.dark-mode.darknight-mode .btn-primary:hover,
+body.dark-mode.darknight-mode .btn-outline-primary:hover {
+    background: linear-gradient(145deg, #66666f, #3f3f46) !important;
+    border-color: #83838b !important;
+}
+
+body.dark-mode.darknight-mode .btn-secondary,
+body.dark-mode.darknight-mode .btn-light,
+body.dark-mode.darknight-mode .btn-outline-light,
+body.dark-mode.darknight-mode .btn-outline-secondary,
+body.dark-mode.darknight-mode .page-link {
+    background: rgba(39, 39, 42, 0.84) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode .btn-secondary:hover,
+body.dark-mode.darknight-mode .btn-light:hover,
+body.dark-mode.darknight-mode .btn-outline-light:hover,
+body.dark-mode.darknight-mode .btn-outline-secondary:hover,
+body.dark-mode.darknight-mode .page-link:hover {
+    background: var(--dn-surface-hover) !important;
+    border-color: rgba(255, 255, 255, 0.28) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .btn-outline-primary {
+    border-color: #71717a !important;
+    color: #e4e4e7 !important;
+}
+
+/* Formularios */
+body.dark-mode.darknight-mode .form-control,
+body.dark-mode.darknight-mode .form-select,
+body.dark-mode.darknight-mode .input-group-text,
+body.dark-mode.darknight-mode .select2-container--default .select2-selection--single,
+body.dark-mode.darknight-mode .select2-container--default .select2-selection--multiple,
+body.dark-mode.darknight-mode .bootstrap-select .dropdown-toggle,
+body.dark-mode.darknight-mode .swal2-input,
+body.dark-mode.darknight-mode .swal2-textarea {
+    background: rgba(10, 10, 12, 0.82) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.025) !important;
+}
+
+body.dark-mode.darknight-mode .form-control:focus,
+body.dark-mode.darknight-mode .form-select:focus,
+body.dark-mode.darknight-mode .select2-container--focus .select2-selection,
+body.dark-mode.darknight-mode .swal2-input:focus,
+body.dark-mode.darknight-mode .swal2-textarea:focus {
+    border-color: #8d8d96 !important;
+    box-shadow: 0 0 0 3px rgba(228, 228, 231, 0.12) !important;
+}
+
+body.dark-mode.darknight-mode .form-control::placeholder,
+body.dark-mode.darknight-mode input::placeholder,
+body.dark-mode.darknight-mode textarea::placeholder {
+    color: #74747b !important;
+}
+
+body.dark-mode.darknight-mode .form-check-input {
+    background-color: #111113 !important;
+    border-color: #5a5a62 !important;
+}
+
+body.dark-mode.darknight-mode .form-check-input:checked {
+    background-color: #d4d4d8 !important;
+    border-color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .select2-dropdown,
+body.dark-mode.darknight-mode .flatpickr-calendar,
+body.dark-mode.darknight-mode .flatpickr-calendar.open {
+    background: #121214 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode .select2-results__option--highlighted,
+body.dark-mode.darknight-mode .flatpickr-day:hover,
+body.dark-mode.darknight-mode .flatpickr-day.selected {
+    background: #3f3f46 !important;
+    color: #ffffff !important;
+}
+
+/* Tablas, listas y bloques de datos */
+body.dark-mode.darknight-mode .table,
+body.dark-mode.darknight-mode .dataTables_wrapper {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--dn-text-secondary);
+    --bs-table-border-color: var(--dn-border);
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .table thead,
+body.dark-mode.darknight-mode .table thead th {
+    background: #202023 !important;
+    color: #ffffff !important;
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode .table tbody tr,
+body.dark-mode.darknight-mode .table-striped tbody tr:nth-of-type(odd) {
+    background: rgba(18, 18, 20, 0.56) !important;
+}
+
+body.dark-mode.darknight-mode .table tbody tr:hover,
+body.dark-mode.darknight-mode .list-group-item:hover {
+    background: rgba(255, 255, 255, 0.065) !important;
+}
+
+body.dark-mode.darknight-mode .table tbody td,
+body.dark-mode.darknight-mode .table tbody th {
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .nav-tabs {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .nav-tabs .nav-link,
+body.dark-mode.darknight-mode .nav-pills .nav-link {
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode .nav-tabs .nav-link:hover,
+body.dark-mode.darknight-mode .nav-pills .nav-link:hover {
+    background: rgba(255, 255, 255, 0.055) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .nav-tabs .nav-link.active {
+    background: rgba(255, 255, 255, 0.10) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 -2px #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .accordion-button:not(.collapsed) {
+    background: #303034 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .progress {
+    background: #242427 !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .progress-bar {
+    background: linear-gradient(90deg, #a1a1aa, #f4f4f5) !important;
+}
+
+/* SweetAlert, tooltips y overlays */
+body.dark-mode.darknight-mode .swal2-popup,
+body.dark-mode.darknight-mode div:where(.swal2-container) div:where(.swal2-popup) {
+    background: rgba(17, 17, 19, 0.96) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    color: var(--dn-text) !important;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.62), inset 0 1px rgba(255, 255, 255, 0.06) !important;
+    -webkit-backdrop-filter: blur(24px) saturate(112%);
+    backdrop-filter: blur(24px) saturate(112%);
+}
+
+body.dark-mode.darknight-mode .swal2-title,
+body.dark-mode.darknight-mode .swal2-html-container {
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-html-container table:not(.table) {
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-html-container table:not(.table) thead,
+body.dark-mode.darknight-mode .swal2-html-container table:not(.table) thead tr {
+    background: #29292d !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .swal2-html-container table:not(.table) :is(th, td) {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .tooltip-inner {
+    background: #f4f4f5 !important;
+    color: #09090b !important;
+    border-color: transparent !important;
+}
+
+body.dark-mode.darknight-mode .modal-backdrop.show,
+body.dark-mode.darknight-mode .offcanvas-backdrop.show {
+    background: #000000 !important;
+    opacity: 0.72 !important;
+}
+
+/* Inicio de Sparta */
+body.dark-mode.darknight-mode .inicio-mkx .hero {
+    background:
+        radial-gradient(circle at 86% 15%, rgba(255, 255, 255, 0.13), transparent 23%),
+        linear-gradient(128deg, #050506 0%, #171719 54%, #09090a 100%) !important;
+    border: 1px solid var(--dn-border) !important;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.44), inset 0 1px rgba(255, 255, 255, 0.07) !important;
+}
+
+body.dark-mode.darknight-mode .inicio-mkx .hero::after {
+    background: linear-gradient(to bottom, #d7df58, #8f9916) !important;
+}
+
+body.dark-mode.darknight-mode .inicio-mkx .qcard {
+    background: linear-gradient(145deg, rgba(31, 31, 34, 0.84), rgba(14, 14, 16, 0.92)) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow: 0 13px 34px rgba(0, 0, 0, 0.30), inset 0 1px rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .inicio-mkx .qcard:hover {
+    border-color: var(--dn-border-strong) !important;
+    background: linear-gradient(145deg, rgba(42, 42, 45, 0.88), rgba(18, 18, 20, 0.94)) !important;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42), inset 0 1px rgba(255, 255, 255, 0.065) !important;
+}
+
+body.dark-mode.darknight-mode .inicio-mkx .qico {
+    background: rgba(255, 255, 255, 0.075) !important;
+    border: 1px solid rgba(255, 255, 255, 0.065) !important;
+}
+
+body.dark-mode.darknight-mode .inicio-mkx .sec-line {
+    background: #353539 !important;
+}
+
+/* Selector exclusivo */
+.user-dropdown-darknight {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    border: 0;
+}
+
+.user-dropdown-darknight .darknight-mode-icon {
+    width: 1.25em;
+    color: #71717a;
+    font-size: 1.08rem;
+    text-align: center;
+}
+
+.user-dropdown-darknight .darknight-exclusive {
+    margin-left: auto;
+    padding: 0.15rem 0.42rem;
+    border: 1px solid rgba(113, 113, 122, 0.38);
+    border-radius: 999px;
+    background: rgba(113, 113, 122, 0.10);
+    color: #71717a;
+    font-size: 0.58rem;
+    font-weight: 800;
+    letter-spacing: 0.35px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.user-dropdown-darknight .darknight-mode-check {
+    display: none;
+    color: var(--dn-success, #22c55e);
+    font-size: 0.72rem;
+}
+
+.user-dropdown-darknight.active-darknight .darknight-mode-icon {
+    color: #f4f4f5 !important;
+    filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.22));
+}
+
+.user-dropdown-darknight.active-darknight .darknight-exclusive {
+    display: none;
+}
+
+.user-dropdown-darknight.active-darknight .darknight-mode-check {
+    display: inline-block;
+    margin-left: auto;
+}
+
+body.dark-mode.darknight-mode .user-dropdown-darknight.active-darknight {
+    background: rgba(255, 255, 255, 0.09) !important;
+    color: #ffffff !important;
+}
+
+/* Centro de operaciones / Monitoreo */
+body.dark-mode.darknight-mode :where(.monitor-page, .monitor-drawer, .monitor-dialog, .monitor-toasts) {
+    --mon-blue: #e4e4e7;
+    --mon-blue-dark: #111113;
+    --mon-ink: #f5f5f6;
+    --mon-muted: #a1a1aa;
+    --mon-border: rgba(255, 255, 255, 0.11);
+    --mon-card: rgba(18, 18, 20, 0.84);
+    --mon-card-strong: rgba(12, 12, 14, 0.96);
+    --mon-soft: rgba(47, 47, 51, 0.68);
+    color: var(--mon-ink) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-hero {
+    background:
+        radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.14), transparent 23%),
+        linear-gradient(135deg, #070708 0%, #1b1b1e 58%, #0c0c0e 100%) !important;
+    border: 1px solid var(--dn-border) !important;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.48), inset 0 1px rgba(255, 255, 255, 0.08) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-hero::before {
+    border-color: rgba(255, 255, 255, 0.07) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-hero::after {
+    background: rgba(200, 214, 43, 0.08) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-select-dark {
+    background: rgba(5, 5, 6, 0.66) !important;
+    border-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-freshness,
+body.dark-mode.darknight-mode .monitor-kpi,
+body.dark-mode.darknight-mode .monitor-chart-card,
+body.dark-mode.darknight-mode .monitor-services-section,
+body.dark-mode.darknight-mode .monitor-activity,
+body.dark-mode.darknight-mode .monitor-service-card,
+body.dark-mode.darknight-mode .monitor-drawer,
+body.dark-mode.darknight-mode .monitor-dialog,
+body.dark-mode.darknight-mode .monitor-toast {
+    background: linear-gradient(145deg, rgba(27, 27, 30, 0.86), rgba(10, 10, 12, 0.94)) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.36), inset 0 1px rgba(255, 255, 255, 0.055) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(110%);
+    backdrop-filter: blur(20px) saturate(110%);
+}
+
+body.dark-mode.darknight-mode .monitor-kpi-primary {
+    background: linear-gradient(145deg, rgba(70, 70, 75, 0.34), rgba(14, 14, 16, 0.92)) !important;
+    border-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-kpi-head i,
+body.dark-mode.darknight-mode .monitor-kpi-help summary,
+body.dark-mode.darknight-mode .monitor-method,
+body.dark-mode.darknight-mode .monitor-drawer-kicker,
+body.dark-mode.darknight-mode .monitor-wall-service-context i {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .monitor-drawer-overlay {
+    background: rgba(0, 0, 0, 0.68) !important;
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+}
+
+body.dark-mode.darknight-mode .monitor-drawer {
+    border-left-color: var(--dn-border-strong) !important;
+    box-shadow: -34px 0 85px rgba(0, 0, 0, 0.64), inset 1px 0 rgba(255, 255, 255, 0.06) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-drawer::before,
+body.dark-mode.darknight-mode .monitor-drawer-body {
+    background: linear-gradient(155deg, rgba(58, 58, 62, 0.22), rgba(12, 12, 14, 0.14) 48%, rgba(0, 0, 0, 0.10)) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-drawer-head,
+body.dark-mode.darknight-mode .monitor-tabs {
+    background: rgba(10, 10, 12, 0.72) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-tabs button.active,
+body.dark-mode.darknight-mode .monitor-endpoint-row:hover,
+body.dark-mode.darknight-mode .monitor-endpoint-selected {
+    background: rgba(255, 255, 255, 0.10) !important;
+    border-color: rgba(255, 255, 255, 0.17) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-tabs button:hover,
+body.dark-mode.darknight-mode .monitor-secondary-btn:hover,
+body.dark-mode.darknight-mode .monitor-service-btn:hover,
+body.dark-mode.darknight-mode .monitor-icon-btn:hover {
+    background: #303034 !important;
+    border-color: #71717a !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .monitor-overview-hero,
+body.dark-mode.darknight-mode .monitor-detail-card,
+body.dark-mode.darknight-mode .monitor-process-panel,
+body.dark-mode.darknight-mode .monitor-endpoint-list,
+body.dark-mode.darknight-mode .monitor-tester,
+body.dark-mode.darknight-mode .monitor-repo-chip,
+body.dark-mode.darknight-mode .monitor-parameter-field,
+body.dark-mode.darknight-mode .monitor-auth-panel,
+body.dark-mode.darknight-mode .monitor-usage-panel,
+body.dark-mode.darknight-mode .monitor-diagnostic-hero,
+body.dark-mode.darknight-mode .monitor-diagnostic-block,
+body.dark-mode.darknight-mode .monitor-notification-block,
+body.dark-mode.darknight-mode .monitor-incident-history {
+    background: rgba(29, 29, 32, 0.72) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-service-metric,
+body.dark-mode.darknight-mode .monitor-endpoint-row:nth-child(odd),
+body.dark-mode.darknight-mode .monitor-channel-grid article {
+    background: rgba(39, 39, 42, 0.64) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-primary-btn {
+    background: linear-gradient(145deg, #5a5a62, #34343a) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    color: #ffffff !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28), inset 0 1px rgba(255, 255, 255, 0.10) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-primary-btn:hover {
+    background: linear-gradient(145deg, #6f6f78, #424249) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-secondary-btn,
+body.dark-mode.darknight-mode .monitor-service-btn,
+body.dark-mode.darknight-mode .monitor-icon-btn,
+body.dark-mode.darknight-mode .monitor-select,
+body.dark-mode.darknight-mode .monitor-input,
+body.dark-mode.darknight-mode .monitor-textarea {
+    background: rgba(18, 18, 20, 0.90) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-terminal-shell,
+body.dark-mode.darknight-mode .monitor-usage-panel pre,
+body.dark-mode.darknight-mode .monitor-response pre {
+    background: #050506 !important;
+    border-color: rgba(255, 255, 255, 0.10) !important;
+    color: #e4e4e7 !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.035), inset 0 18px 42px rgba(0, 0, 0, 0.32) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-service-spark {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.065), rgba(8, 8, 9, 0.34)) !important;
+    border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-service-spark polyline {
+    stroke: #d4d4d8 !important;
+    filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.34)) !important;
+}
+
+body.dark-mode.darknight-mode .monitor-method.POST {
+    color: #6ee7b7 !important;
+}
+
+body.dark-mode.darknight-mode .monitor-method.PUT,
+body.dark-mode.darknight-mode .monitor-method.PATCH {
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode.monitor-wall-active {
+    background:
+        radial-gradient(circle at 82% 8%, rgba(255, 255, 255, 0.07), transparent 33%),
+        linear-gradient(145deg, #030304 0%, #0d0d0f 52%, #161619 100%) !important;
+}
+
+/* Scrollbar neutral */
+body.dark-mode.darknight-mode ::-webkit-scrollbar-track {
+    background: #0b0b0d !important;
+}
+
+body.dark-mode.darknight-mode ::-webkit-scrollbar-thumb {
+    background: #3f3f46 !important;
+    border: 2px solid #0b0b0d !important;
+}
+
+body.dark-mode.darknight-mode ::-webkit-scrollbar-thumb:hover {
+    background: #5b5b63 !important;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    body.dark-mode.darknight-mode .layout-menu,
+    body.dark-mode.darknight-mode .layout-navbar,
+    body.dark-mode.darknight-mode .card,
+    body.dark-mode.darknight-mode .modal-content,
+    body.dark-mode.darknight-mode .offcanvas,
+    body.dark-mode.darknight-mode .dropdown-menu {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
+
+/* ========================================================================== */
+/* Cierre de Crédito                                                        */
+/* La vista declara sus estilos dentro del body. Por eso esta capa usa la     */
+/* firma completa de Darknight e !important en valores que también llegan     */
+/* inline desde sus renderizadores de DataTables.                             */
+/* ========================================================================== */
+
+/* Encabezado y contenedor principal */
+body.dark-mode.darknight-mode .cc-header-gradient {
+    background:
+        radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.13), transparent 27%),
+        linear-gradient(135deg, #070708 0%, #202023 58%, #0b0b0d 100%) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.46), inset 0 1px rgba(255, 255, 255, 0.08) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .cc-header-gradient h4,
+body.dark-mode.darknight-mode .cc-header-gradient p,
+body.dark-mode.darknight-mode .cc-header-gradient i {
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .manual-help-btn {
+    background: rgba(255, 255, 255, 0.09) !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.06) !important;
+}
+
+body.dark-mode.darknight-mode .manual-help-btn:hover {
+    background: rgba(255, 255, 255, 0.17) !important;
+    border-color: rgba(255, 255, 255, 0.42) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabs,
+body.dark-mode.darknight-mode #ccTabContent,
+body.dark-mode.darknight-mode #ccTabContent > .tab-pane,
+body.dark-mode.darknight-mode #cartera-subtabs,
+body.dark-mode.darknight-mode #cartera-subtabs + .tab-content {
+    background: transparent !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text) !important;
+}
+
+/* Pestañas principales y subpestañas */
+body.dark-mode.darknight-mode .cc-nav-tabs .nav-link {
+    background: transparent !important;
+    border-color: transparent !important;
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode .cc-nav-tabs .nav-link:hover:not(.active) {
+    background: rgba(255, 255, 255, 0.055) !important;
+    border-color: rgba(255, 255, 255, 0.07) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .cc-nav-tabs .nav-link.active {
+    background: linear-gradient(180deg, rgba(67, 67, 72, 0.74), rgba(34, 34, 37, 0.88)) !important;
+    border-color: var(--dn-border-strong) !important;
+    border-bottom-color: #262629 !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 -2px #e4e4e7, inset 0 1px rgba(255, 255, 255, 0.07) !important;
+}
+
+body.dark-mode.darknight-mode :is(#tab-vobo-btn, #tab-cartera-btn, #tab-peticiones-btn) > i {
+    background: transparent !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode :is(#tab-vobo-btn, #tab-cartera-btn, #tab-peticiones-btn) > .badge,
+body.dark-mode.darknight-mode :is(#badge-cart-recibidos, #badge-cart-notificados) {
+    background: #4b4b52 !important;
+    border-color: rgba(255, 255, 255, 0.14) !important;
+    color: #ffffff !important;
+}
+
+/* Búsqueda, filtros, selectores de vista y paginación */
+body.dark-mode.darknight-mode #barraGeneral-wrap {
+    background: rgba(18, 18, 20, 0.82) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.035) !important;
+}
+
+body.dark-mode.darknight-mode #barraGeneral-wrap label,
+body.dark-mode.darknight-mode #barraGeneral-wrap label[style] {
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #barraGeneral-input,
+body.dark-mode.darknight-mode .cc-pager-len select {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #barraGeneral-limpiar {
+    color: #b9b9be !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-filtros-btn-toggle, .cc-filtro-opcion, .cc-filtro-hist-opcion, .cc-filtro-conv, .ep-view-btn) {
+    background: rgba(30, 30, 33, 0.88) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.035) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-filtros-btn-toggle, .cc-filtro-opcion, .cc-filtro-hist-opcion, .cc-filtro-conv, .ep-view-btn):hover {
+    background: #303034 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-filtros-btn-toggle.open, .cc-filtro-opcion.active, .cc-filtro-hist-opcion.active, .cc-filtro-conv.active, .ep-view-btn.active) {
+    background: rgba(255, 255, 255, 0.11) !important;
+    border-color: rgba(255, 255, 255, 0.28) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.035) !important;
+}
+
+/* Los estados operativos conservan su semántica. */
+body.dark-mode.darknight-mode .cc-filtro-opcion[data-filtro="con_docs"].active,
+body.dark-mode.darknight-mode .cc-filtro-conv[data-filtro-conv="con_docs"].active,
+body.dark-mode.darknight-mode .cc-filtro-hist-opcion[data-filtro-hist="enviado_cartera"].active {
+    background: rgba(34, 197, 94, 0.14) !important;
+    border-color: rgba(74, 222, 128, 0.46) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .cc-filtro-opcion[data-filtro="devueltos"].active,
+body.dark-mode.darknight-mode .cc-filtro-hist-opcion[data-filtro-hist="en_cola,listo_envio"].active {
+    background: rgba(245, 158, 11, 0.13) !important;
+    border-color: rgba(251, 191, 36, 0.48) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-filtro-conv[data-filtro-conv="cancelados"], .cc-filtro-hist-opcion[data-filtro-hist="descartado"]).active {
+    background: rgba(239, 68, 68, 0.14) !important;
+    border-color: rgba(251, 113, 133, 0.48) !important;
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-pager-wrap, .cc-pager-info, .cc-pager-len, .cc-filtro-count) {
+    border-color: var(--dn-border) !important;
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode .cc-scroll-top-btn {
+    background: linear-gradient(145deg, #5a5a62, #34343a) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38), inset 0 1px rgba(255, 255, 255, 0.09) !important;
+}
+
+body.dark-mode.darknight-mode .cc-btn-convenio {
+    background: linear-gradient(145deg, #5a5a62, #34343a) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    color: #ffffff !important;
+}
+
+/* Superficies de todas las vistas y paneles de detalle */
+body.dark-mode.darknight-mode :is(.cc-conv-card, .ep-list-row, .cc-ep-detail-panel, .cc-side-panel, .cc-empty-state) {
+    background: linear-gradient(145deg, rgba(29, 29, 32, 0.91), rgba(12, 12, 14, 0.95)) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.34), inset 0 1px rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-conv-card:hover, .ep-list-row:hover) {
+    background: linear-gradient(145deg, rgba(38, 38, 42, 0.94), rgba(15, 15, 17, 0.97)) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.43), inset 0 1px rgba(255, 255, 255, 0.06) !important;
+}
+
+body.dark-mode.darknight-mode .cc-conv-card-header {
+    background: linear-gradient(135deg, #29292d 0%, #111113 100%) !important;
+    border-bottom: 1px solid var(--dn-border) !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.055) !important;
+}
+
+body.dark-mode.darknight-mode .cc-conv-card-header :is(.cc-credito-id, .cc-credito-id small, .cc-prog-label),
+body.dark-mode.darknight-mode .cc-conv-card-header [style*="color:#fff"] {
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .cc-conv-card-footer {
+    background: rgba(6, 6, 7, 0.58) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-resumen-aplicacion, .cc-doccheck-wrap, .cc-timeline, .cc-s2-block) {
+    background: rgba(32, 32, 35, 0.78) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.035) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-res-title, .cc-s2-block-title, .cc-det-primary, .cc-det-section-title, .cc-side-panel-header .cc-sp-title, .ep-lr-id) {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-conv-details .cc-detail-row .cc-lbl, .cc-doccheck-title, .cc-s2-label, .cc-timeline-title, .cc-det-registered-by, .ep-lr-prod) {
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-conv-details .cc-detail-row .cc-val, .cc-resumen-aplicacion .cc-res-row.total, .cc-s2-value, .cc-tl-label, .ep-lr-name) {
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-resumen-aplicacion .cc-res-row, .cc-tl-date, .cc-s2-footer, .cc-s2-empty) {
+    color: var(--dn-text-secondary) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .cc-side-panel-header,
+body.dark-mode.darknight-mode .cc-conv-card.cc-has-panel {
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode .cc-side-panel-close {
+    color: #b5b5bb !important;
+}
+
+body.dark-mode.darknight-mode .cc-side-panel-close:hover {
+    color: var(--dn-danger) !important;
+}
+
+body.dark-mode.darknight-mode .cc-tl-row:not(:last-child)::after {
+    background: #45454b !important;
+}
+
+body.dark-mode.darknight-mode .cc-tl-dot.pending {
+    background: #1f1f22 !important;
+    border-color: #71717a !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-pct-badge, .cc-estatus-activo, .cc-estatus-enviado_cartera, .cc-estatus-notificado_cartera, .cc-estatus-cerrado, .cc-hist-en-proceso, .cc-hist-notificado, .cc-hist-cerrado, .cc-trail--notif .cc-trail-step--active, .cc-trail--cerrado .cc-trail-step--active, .cc-age-badge.age-mins) {
+    background: rgba(255, 255, 255, 0.10) !important;
+    border-color: rgba(255, 255, 255, 0.20) !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .cc-trail-step {
+    background: rgba(255, 255, 255, 0.075) !important;
+    color: #b7b7bd !important;
+}
+
+body.dark-mode.darknight-mode :is(.ep-wait-blue, .ep-wait-blue .ep-espera-chip) {
+    background: rgba(255, 255, 255, 0.075) !important;
+    border-color: rgba(255, 255, 255, 0.17) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .ep-wait-blue .ep-espera-icon {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .ep-cel-desp {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(255, 255, 255, 0.18) !important;
+    color: #d4d4d8 !important;
+}
+
+/* Descripciones y avisos de cada pestaña */
+body.dark-mode.darknight-mode .cc-subtab-desc,
+body.dark-mode.darknight-mode #tab-peticiones > .cc-subtab-desc {
+    background: rgba(38, 38, 41, 0.80) !important;
+    border-color: #a1a1aa !important;
+    color: #d4d4d8 !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.035) !important;
+}
+
+body.dark-mode.darknight-mode .cc-subtab-desc i,
+body.dark-mode.darknight-mode #tab-peticiones > .cc-subtab-desc i {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .cc-subtab-desc--notif {
+    background: rgba(22, 101, 52, 0.17) !important;
+    border-color: #4ade80 !important;
+    color: #bbf7d0 !important;
+}
+
+/* Tablas de Convenios, Vo.Bo, Movimientos y Cartera */
+body.dark-mode.darknight-mode #ccTabContent .card-datatable,
+body.dark-mode.darknight-mode #ccTabContent .table-responsive,
+body.dark-mode.darknight-mode #ccTabContent .dataTables_wrapper {
+    background: transparent !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--dn-text-secondary);
+    --bs-table-border-color: var(--dn-border);
+    background: transparent !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .table > thead,
+body.dark-mode.darknight-mode #ccTabContent .table > thead > tr,
+body.dark-mode.darknight-mode #ccTabContent .table > thead > tr > th {
+    background: #222225 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .table > tbody > tr {
+    background: rgba(17, 17, 19, 0.74) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .table > tbody > tr:hover {
+    background: rgba(255, 255, 255, 0.055) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .table > tbody > tr > :is(td, th),
+body.dark-mode.darknight-mode #ccTabContent .table.dataTable.dtr-inline.collapsed > tbody > tr > td.child {
+    background-color: transparent !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .table > tbody > tr.child,
+body.dark-mode.darknight-mode #ccTabContent .table > tbody > tr.child > td {
+    background: #0d0d0f !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent :is(.dataTables_length, .dataTables_filter, .dataTables_info, .dataTables_paginate),
+body.dark-mode.darknight-mode #ccTabContent :is(.dataTables_length, .dataTables_filter) label {
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent :is(.dataTables_length select, .dataTables_filter input) {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .page-link {
+    background: #1c1c1f !important;
+    border-color: var(--dn-border) !important;
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .page-item.active .page-link {
+    background: #4b4b52 !important;
+    border-color: #74747c !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .page-item.disabled .page-link {
+    background: #111113 !important;
+    color: #626268 !important;
+}
+
+/* Peticiones: listado, detalle desplegable y acciones */
+body.dark-mode.darknight-mode #tablaPeticiones > tbody > tr,
+body.dark-mode.darknight-mode #tablaPeticiones > tbody > tr:hover,
+body.dark-mode.darknight-mode #tablaPeticiones > tbody > tr > td {
+    background: transparent !important;
+    border-color: transparent !important;
+}
+
+body.dark-mode.darknight-mode .cc-pet-row {
+    background: linear-gradient(145deg, rgba(31, 31, 34, 0.94), rgba(15, 15, 17, 0.97)) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow: 0 9px 24px rgba(0, 0, 0, 0.30), inset 0 1px rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .cc-pet-row:hover {
+    background: linear-gradient(145deg, rgba(42, 42, 46, 0.96), rgba(18, 18, 20, 0.98)) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: 0 13px 30px rgba(0, 0, 0, 0.40), inset 0 1px rgba(255, 255, 255, 0.06) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-pet-title, .cc-pet-sub strong, .cc-pet-date-strong) {
+    color: #f0f0f2 !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-pet-sub, .cc-pet-meta, .cc-pet-money, #tablaPeticiones_wrapper .dataTables_info) {
+    color: #aaaab1 !important;
+}
+
+body.dark-mode.darknight-mode .cc-pet-meta-line {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .cc-pet-meta-line i {
+    color: #b8b8be !important;
+}
+
+body.dark-mode.darknight-mode .cc-pet-action-view {
+    background: #35353a !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-pet-chip-react, .cc-pet-money-pill, .cc-pet-action-ok, .badge-env-finalizado) {
+    background: rgba(21, 128, 61, 0.20) !important;
+    border-color: rgba(74, 222, 128, 0.38) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-pet-chip-cancel, .cc-pet-action-danger) {
+    background: rgba(185, 28, 28, 0.21) !important;
+    border-color: rgba(251, 113, 133, 0.38) !important;
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode .badge-en-proceso {
+    background: rgba(202, 138, 4, 0.19) !important;
+    border-color: rgba(251, 191, 36, 0.38) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode .cc-pet-detail {
+    background: #0a0a0c !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #tablaPeticiones :is(.fa-eye, .fa-eye-slash, .fa-plus-circle, .fa-minus-circle) {
+    color: #e4e4e7 !important;
+}
+
+/* Amortización en panel lateral, detalle de convenio y peticiones */
+body.dark-mode.darknight-mode :is(.cc-amort-table, .cc-pet-amort-table) {
+    background: #0b0b0d !important;
+    border: 1px solid var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-amort-table, .cc-pet-amort-table) thead,
+body.dark-mode.darknight-mode :is(.cc-amort-table, .cc-pet-amort-table) th {
+    background: #29292d !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-amort-table, .cc-pet-amort-table) td {
+    background: #111113 !important;
+    border-color: var(--dn-border) !important;
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-amort-table, .cc-pet-amort-table) tr:hover td {
+    background: #1c1c1f !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-amort-table, .cc-pet-amort-table) tr.pagada td {
+    background: rgba(21, 128, 61, 0.16) !important;
+    color: #d1fae5 !important;
+}
+
+body.dark-mode.darknight-mode :is(.cc-amort-table, .cc-pet-amort-table) tr.pendiente td {
+    background: rgba(185, 28, 28, 0.13) !important;
+    color: #ffe4e6 !important;
+}
+
+body.dark-mode.darknight-mode .cc-pet-amort-wrap {
+    background: #0b0b0d !important;
+    border-radius: 0.5rem;
+}
+
+/* Manual de ayuda: todas sus pestañas y bloques */
+body.dark-mode.darknight-mode .manual-faq-modal .modal-content,
+body.dark-mode.darknight-mode .manual-faq-modal .modal-body,
+body.dark-mode.darknight-mode .manual-faq-modal .modal-footer {
+    background: linear-gradient(145deg, rgba(25, 25, 28, 0.98), rgba(9, 9, 10, 0.99)) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal .modal-header {
+    background: linear-gradient(135deg, #2b2b2f 0%, #0b0b0d 100%) !important;
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal .manual-tabs {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal .manual-tabs .nav-link {
+    background: transparent !important;
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal .manual-tabs .nav-link.active {
+    background: rgba(255, 255, 255, 0.11) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 -2px #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal :is(.manual-pane-title, .manual-rule i) {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal :is(.manual-note, .manual-rule) {
+    background: rgba(35, 35, 38, 0.78) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal :is(.manual-list, .manual-step strong, .manual-rule strong) {
+    color: #eeeeef !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal :is(.manual-step, .manual-rule span) {
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal .manual-step-num {
+    background: linear-gradient(145deg, #65656d, #38383e) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .manual-faq-modal .manual-pill {
+    background: rgba(255, 255, 255, 0.09) !important;
+    border: 1px solid var(--dn-border) !important;
+    color: #e4e4e7 !important;
+}
+
+/* Modal operativo de Vo.Bo */
+body.dark-mode.darknight-mode #ccModalVoBo .modal-content,
+body.dark-mode.darknight-mode #ccModalVoBo :is(.modal-header, .modal-body, .modal-footer) {
+    background: linear-gradient(145deg, rgba(25, 25, 28, 0.98), rgba(9, 9, 10, 0.99)) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #ccModalVoBo :is(.form-control, .form-select) {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+/* Los flujos del módulo usan SweetAlert para devolver, autorizar y descartar. */
+body.dark-mode.darknight-mode :is(.swal2-select, .swal2-validation-message) {
+    background: #111113 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode :is(.swal2-confirm, .swal2-cancel, .swal2-deny) {
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28), inset 0 1px rgba(255, 255, 255, 0.07) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-cancel {
+    background: #39393f !important;
+    color: #ffffff !important;
+}
+
+/* Renderizadores con estilos inline: neutraliza azules estructurales y da       */
+/* contraste oscuro a avisos semánticos sin convertirlos en grises.             */
+body.dark-mode.darknight-mode #ccTabContent [style*="color:#1e293b"],
+body.dark-mode.darknight-mode #ccTabContent [style*="color:#475569"],
+body.dark-mode.darknight-mode #ccTabContent [style*="color:#566a7f"],
+body.dark-mode.darknight-mode #ccTabContent [style*="color:#6b7a90"],
+body.dark-mode.darknight-mode #ccTabContent [style*="color:#0003d1"],
+body.dark-mode.darknight-mode #ccTabContent [style*="color:#3b82f6"],
+body.dark-mode.darknight-mode #ccTabContent [style*="color:#1d4ed8"] {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent .cc-btn-confirmar[style*="#2563eb"],
+body.dark-mode.darknight-mode #ccTabContent [style*="linear-gradient(135deg,#2563eb,#3b82f6)"] {
+    background: linear-gradient(145deg, #5a5a62, #34343a) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fef3c7"],
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fefce8"],
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fef9c3"],
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fffbeb"] {
+    background: rgba(120, 53, 15, 0.25) !important;
+    border-color: rgba(251, 191, 36, 0.42) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fef3c7"] *,
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fefce8"] *,
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fef9c3"] * {
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fef2f2"],
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fee2e2"] {
+    background: rgba(127, 29, 29, 0.25) !important;
+    border-color: rgba(251, 113, 133, 0.42) !important;
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fef2f2"] *,
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#fee2e2"] * {
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#dcfce7"] {
+    background: rgba(21, 128, 61, 0.21) !important;
+    border-color: rgba(74, 222, 128, 0.38) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#f1f5f9"] {
+    background: rgba(255, 255, 255, 0.075) !important;
+    border-color: var(--dn-border) !important;
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode #ccTabContent [style*="background:#e0e7ff"] {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: var(--dn-border) !important;
+    color: #d4d4d8 !important;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    body.dark-mode.darknight-mode :is(.cc-header-gradient, .cc-conv-card, .cc-side-panel, .cc-pet-row, .manual-faq-modal .modal-content) {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
+
+/* ========================================================================== */
+/* Crear Convenio                                                             */
+/* La vista contiene CSS y renderizadores inline posteriores al tema global.  */
+/* Todos los overrides quedan acotados a su raiz y modales propios.            */
+/* ========================================================================== */
+
+/* Encabezado y estructura principal */
+body.dark-mode.darknight-mode .convenios-crear-page .conv-header-gradient {
+    background:
+        radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.13), transparent 27%),
+        linear-gradient(135deg, #070708 0%, #202023 58%, #0b0b0d 100%) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.46), inset 0 1px rgba(255, 255, 255, 0.08) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .conv-header-gradient :is(h4, p, i) {
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .manual-help-btn {
+    background: rgba(255, 255, 255, 0.09) !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.06) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .manual-help-btn:hover {
+    background: rgba(255, 255, 255, 0.17) !important;
+    border-color: rgba(255, 255, 255, 0.42) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page #convContenido > h5,
+body.dark-mode.darknight-mode .convenios-crear-page #amortTitulo {
+    color: #e4e4e7 !important;
+}
+
+/* Banner del credito */
+body.dark-mode.darknight-mode .convenios-crear-page .credito-banner {
+    background:
+        radial-gradient(circle at 92% 18%, rgba(255, 255, 255, 0.09), transparent 25%),
+        linear-gradient(135deg, #09090b 0%, #2a2a2e 100%) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+    box-shadow: 0 13px 32px rgba(0, 0, 0, 0.36), inset 0 1px rgba(255, 255, 255, 0.055) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .credito-banner .label {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .credito-banner .valor,
+body.dark-mode.darknight-mode .convenios-crear-page .credito-banner [style*="color:#e2e8f0"] {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .credito-banner .badge[style*="#3b82f6"] {
+    background: #52525b !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    color: #ffffff !important;
+}
+
+/* Ofertas y selector de reactivacion */
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card,
+body.dark-mode.darknight-mode .swal2-popup .reactivar-ofertas-grid .oferta-card {
+    background: linear-gradient(145deg, rgba(30, 30, 33, 0.94), rgba(13, 13, 15, 0.97)) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+    box-shadow: 0 12px 29px rgba(0, 0, 0, 0.32), inset 0 1px rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card:hover,
+body.dark-mode.darknight-mode .swal2-popup .reactivar-ofertas-grid .oferta-card:hover {
+    background: linear-gradient(145deg, rgba(42, 42, 46, 0.96), rgba(18, 18, 20, 0.98)) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: 0 17px 38px rgba(0, 0, 0, 0.42), inset 0 1px rgba(255, 255, 255, 0.065) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card :is(.titulo-oferta, .porcentaje),
+body.dark-mode.darknight-mode .swal2-popup .reactivar-ofertas-grid .oferta-card :is(.titulo-oferta, .porcentaje) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card :is(.desc-oferta, .detalle-item),
+body.dark-mode.darknight-mode .swal2-popup .reactivar-ofertas-grid .oferta-card :is(.desc-oferta, .detalle-item) {
+    color: #b5b5bb !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivar-modal-layout,
+body.dark-mode.darknight-mode .swal2-popup .reactivar-modal-layout :is(.fw-bold, strong) {
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card .detalle-item i,
+body.dark-mode.darknight-mode .swal2-popup .reactivar-ofertas-grid .oferta-card .detalle-item i {
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card .check-confirmado {
+    background: #22c55e !important;
+    border-color: #4ade80 !important;
+    color: #07120b !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card:is(.seleccionada, .seleccionada-final) {
+    background: linear-gradient(145deg, #3c3c42, #1b1b1e) !important;
+    border-color: #d4d4d8 !important;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.44), inset 0 0 0 1px rgba(255, 255, 255, 0.12) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivar-ofertas-grid .oferta-card.reactivacion-modal-selected {
+    background: linear-gradient(145deg, rgba(20, 83, 45, 0.40), rgba(9, 34, 22, 0.88)) !important;
+    border-color: #4ade80 !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.40), inset 0 0 0 1px rgba(74, 222, 128, 0.12) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivar-select-badge {
+    background: #202023 !important;
+    border-color: #71717a !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivacion-modal-selected .reactivar-select-badge {
+    background: #22c55e !important;
+    border-color: #4ade80 !important;
+    color: #07120b !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivar-motivo-panel {
+    background: linear-gradient(145deg, #202023, #101012) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivar-motivo-panel :is(.form-control, textarea) {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivar-motivo-panel [style*="color:#5b2d8e"] {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .swal2-popup .reactivar-motivo-hint {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card.oferta-historica,
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card.congelada {
+    background: #171719 !important;
+    border-color: #4b4b52 !important;
+    opacity: 0.86 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card.oferta-historica::after {
+    background: #3f3f46 !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card.oferta-completada {
+    background: rgba(20, 83, 45, 0.20) !important;
+    border-color: rgba(74, 222, 128, 0.52) !important;
+    opacity: 0.88 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) :is(.badge-completado-card, .badge-estatus-completado) {
+    background: rgba(21, 128, 61, 0.28) !important;
+    border-color: rgba(74, 222, 128, 0.48) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card.oferta-cancelada {
+    background: rgba(127, 29, 29, 0.20) !important;
+    border-color: rgba(251, 113, 133, 0.50) !important;
+    opacity: 0.88 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card.oferta-bloqueada-permanente {
+    background: linear-gradient(145deg, rgba(69, 10, 10, 0.74), rgba(24, 9, 10, 0.96)) !important;
+    border-color: #ef4444 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card.oferta-bloqueada-permanente :is(.titulo-oferta, .porcentaje) {
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .oferta-card:is(.oferta-bloqueada-permanente, .oferta-cancelada) .detalle-item i {
+    color: var(--dn-danger) !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) :is(.badge-cancelado-card, .badge-bloqueado-permanente, .badge-estatus-cancelado) {
+    background: rgba(185, 28, 28, 0.32) !important;
+    border-color: rgba(251, 113, 133, 0.52) !important;
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .badge-estatus-activo,
+body.dark-mode.darknight-mode .convenios-crear-page .banner-convenio-activo-light {
+    background: rgba(21, 128, 61, 0.20) !important;
+    border-color: rgba(74, 222, 128, 0.46) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .badge-estatus-incumplimiento {
+    background: rgba(180, 83, 9, 0.22) !important;
+    border-color: rgba(251, 191, 36, 0.50) !important;
+    color: #fcd34d !important;
+}
+
+/* Plazo, progreso y resumen */
+body.dark-mode.darknight-mode .convenios-crear-page .conv-slider-section,
+body.dark-mode.darknight-mode .convenios-crear-page .conv-progress-wrap {
+    background: linear-gradient(145deg, rgba(32, 32, 35, 0.90), rgba(13, 13, 15, 0.96)) !important;
+    border: 1px solid var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.04) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page :is(.conv-slider-section h5, .semanas-valor, .conv-progress-label) {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page :is(.semanas-labels, .conv-progress-info) {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .conv-progress-info,
+body.dark-mode.darknight-mode .convenios-crear-page #rayoBtns {
+    flex-wrap: wrap !important;
+    gap: 0.6rem 1rem !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page #rayoBtns .rayo-btn {
+    background: rgba(31, 31, 34, 0.88) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page #rayoBtns .rayo-btn.btn-primary,
+body.dark-mode.darknight-mode .convenios-crear-page #rayoBtns .rayo-btn:not(.btn-outline-primary):not(.btn-outline-secondary) {
+    background: linear-gradient(145deg, #616169, #343438) !important;
+    border-color: #a1a1aa !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page input[type="range"].conv-range {
+    background: #4a4a50 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page input[type="range"].conv-range::-webkit-slider-thumb {
+    background: #e4e4e7 !important;
+    border: 2px solid #71717a !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page input[type="range"].conv-range::-moz-range-thumb {
+    background: #e4e4e7 !important;
+    border: 2px solid #71717a !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .conv-progress-bar-bg {
+    background: #323237 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .conv-progress-bar-fill {
+    background: linear-gradient(90deg, #16a34a, #86efac) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .alerta-incumplimiento {
+    background: linear-gradient(145deg, rgba(120, 53, 15, 0.36), rgba(32, 18, 5, 0.92)) !important;
+    border-color: rgba(251, 191, 36, 0.55) !important;
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .conv-saldado-banner {
+    background: linear-gradient(145deg, rgba(20, 83, 45, 0.34), rgba(5, 28, 16, 0.94)) !important;
+    border-color: rgba(74, 222, 128, 0.50) !important;
+    color: #bbf7d0 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .conv-saldado-banner :is(.text-muted, [style*="color:#166534"], [style*="color:#22c55e"]) {
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .conv-status-badge {
+    border: 1px solid var(--dn-border-strong) !important;
+    font-weight: 700 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .conv-status-badge--success {
+    background: rgba(21, 128, 61, 0.28) !important;
+    border-color: rgba(74, 222, 128, 0.48) !important;
+    color: #bbf7d0 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .conv-status-badge--danger {
+    background: rgba(185, 28, 28, 0.30) !important;
+    border-color: rgba(251, 113, 133, 0.52) !important;
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .conv-status-badge--pending {
+    background: rgba(180, 83, 9, 0.24) !important;
+    border-color: rgba(251, 191, 36, 0.48) !important;
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) :is(.conv-status-badge--neutral, .conv-status-badge--muted) {
+    background: #3f3f46 !important;
+    border-color: #71717a !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page #libreNotice {
+    background: rgba(255, 255, 255, 0.075) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page :is(#adjuntarArchivoSection > div, #amortPersonalizar > div, #docAdjuntoConvenio, #docAdjuntoForm),
+body.dark-mode.darknight-mode #modalMigracion :is(#migPreview > div, #migModoGloboRadios > div) {
+    background: linear-gradient(145deg, #202023, #101012) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page :is(#adjuntarArchivoSection, #docAdjuntoConvenio, #docAdjuntoForm) .form-control::file-selector-button,
+body.dark-mode.darknight-mode #modalMigracion .form-control::file-selector-button {
+    background: #303034 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page :is(#amortResumenAplicacion, #docAdjuntoConvenio, #docAdjuntoForm) .bg-white {
+    background: #18181b !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page #cc-cancelamiento-pendiente-info {
+    background: rgba(180, 83, 9, 0.20) !important;
+    border-color: rgba(251, 191, 36, 0.48) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page :is(.form-control, .form-select)[readonly],
+body.dark-mode.darknight-mode .convenios-crear-page :is(.form-control, .form-select):disabled,
+body.dark-mode.darknight-mode #modalMigracion :is(.form-control, .form-select)[readonly],
+body.dark-mode.darknight-mode #modalMigracion :is(.form-control, .form-select):disabled {
+    background: #151517 !important;
+    border-color: var(--dn-border) !important;
+    color: #a1a1aa !important;
+    opacity: 1 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .form-control.is-invalid,
+body.dark-mode.darknight-mode #modalMigracion .form-control.is-invalid,
+body.dark-mode.darknight-mode .swal2-popup :is(.swal2-input, .form-control).is-invalid {
+    background: rgba(127, 29, 29, 0.24) !important;
+    border-color: #fb7185 !important;
+    color: #ffe4e6 !important;
+    box-shadow: 0 0 0 3px rgba(251, 113, 133, 0.13) !important;
+}
+
+body.dark-mode.darknight-mode #libreTotalIndicador[style*="#f0fdf4"],
+body.dark-mode.darknight-mode #libreTotalIndicador[style*="rgb(240, 253, 244)"] {
+    background: rgba(21, 128, 61, 0.20) !important;
+    border-color: rgba(74, 222, 128, 0.50) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode #libreTotalIndicador[style*="#fff1f2"],
+body.dark-mode.darknight-mode #libreTotalIndicador[style*="rgb(255, 241, 242)"] {
+    background: rgba(185, 28, 28, 0.22) !important;
+    border-color: rgba(251, 113, 133, 0.50) !important;
+    color: #fda4af !important;
+}
+
+/* Amortizacion principal e historial expandible */
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .tabla-amort {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--dn-text-secondary);
+    --bs-table-border-color: var(--dn-border);
+    background: transparent !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .tabla-amort thead,
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .tabla-amort thead tr,
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .tabla-amort thead th {
+    background: #29292d !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .tabla-amort tbody td {
+    background: #111113 !important;
+    border-color: var(--dn-border) !important;
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .tabla-amort tbody tr:nth-child(even) td {
+    background: #19191c !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) .tabla-amort tbody tr:hover td {
+    background: #27272b !important;
+}
+
+body.dark-mode.darknight-mode #modalHistorial .fila-detalle-amort td,
+body.dark-mode.darknight-mode #modalHistorial .amort-accordion {
+    background: #0b0b0d !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page #amortResumenCards .border,
+body.dark-mode.darknight-mode #modalMigracion #migResumenCards .border {
+    background: linear-gradient(145deg, #242427, #131315) !important;
+    border-color: var(--dn-border) !important;
+    color: #f4f4f5 !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.035) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page #amortResumenCards .text-muted,
+body.dark-mode.darknight-mode #modalMigracion #migResumenCards .text-muted {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .amort-resumen td:first-child {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .convenios-crear-page .amort-resumen td:last-child {
+    color: #f4f4f5 !important;
+}
+
+/* Modales operativos */
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalHistorial, #modalVerComprobante, #modalMigracion, #modalFaqConvenios) .modal-content,
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalHistorial, #modalVerComprobante, #modalMigracion, #modalFaqConvenios) :is(.modal-body, .modal-footer) {
+    background: linear-gradient(145deg, rgba(25, 25, 28, 0.985), rgba(8, 8, 9, 0.995)) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalHistorial, #modalVerComprobante, #modalMigracion, #modalFaqConvenios) .modal-header {
+    background: linear-gradient(135deg, #2b2b2f 0%, #0b0b0d 100%) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante) .modal-header {
+    background: linear-gradient(135deg, #5a3708 0%, #211405 100%) !important;
+    border-color: rgba(251, 191, 36, 0.46) !important;
+    color: #fef3c7 !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalHistorial, #modalVerComprobante, #modalMigracion, #modalFaqConvenios) .modal-title,
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalHistorial, #modalVerComprobante, #modalMigracion, #modalFaqConvenios) .modal-title * {
+    color: inherit !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalVerComprobante, #modalMigracion) :is(.form-control, .form-select, .input-group-text) {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalVerComprobante, #modalMigracion) :is(.form-control, .form-select):focus {
+    border-color: #8d8d96 !important;
+    box-shadow: 0 0 0 3px rgba(228, 228, 231, 0.12) !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalVerComprobante, #modalMigracion) label {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalConciliacion, #modalSubirComprobante, #modalVerComprobante, #modalMigracion) hr {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode :is(#subirCompInfo, #verCompInfo) .border {
+    background: #1c1c1f !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #verCompVisualizador :is(iframe, img) {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalConciliacion, #modalSubirComprobante, #modalHistorial, #modalVerComprobante, #modalMigracion) .btn-warning {
+    background: #92400e !important;
+    border-color: #b45309 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalConciliacion, #modalSubirComprobante, #modalHistorial, #modalVerComprobante, #modalMigracion) .btn-outline-warning {
+    background: rgba(180, 83, 9, 0.15) !important;
+    border-color: rgba(251, 191, 36, 0.55) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) [style*="background:#22c55e"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) [style*="background: rgb(34, 197, 94)"] {
+    background: rgba(21, 128, 61, 0.28) !important;
+    border-color: rgba(74, 222, 128, 0.48) !important;
+    color: #bbf7d0 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) [style*="background:#ef4444"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalHistorial) [style*="background: rgb(239, 68, 68)"] {
+    background: rgba(185, 28, 28, 0.30) !important;
+    border-color: rgba(251, 113, 133, 0.52) !important;
+    color: #fecdd3 !important;
+}
+
+/* Registro de convenio existente y preamortizacion */
+body.dark-mode.darknight-mode #modalMigracion :is(#migModoGloboRadios > div, #colPreamortizacion > div) {
+    background: linear-gradient(145deg, #202023, #101012) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #colPreamortizacion h6,
+body.dark-mode.darknight-mode #modalMigracion #migTotalBase,
+body.dark-mode.darknight-mode #modalMigracion #migTotalFinal {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #preamortVacio {
+    color: #96969c !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #migResumenCards .text-info {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #migErrorSemanal {
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion :is(#preamortTablaWrap, #migLibreWrap) table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--dn-text-secondary);
+    --bs-table-border-color: var(--dn-border);
+    background: transparent !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion :is(#preamortThead, #preamortThead tr, #migLibreWrap thead, #migLibreWrap thead tr, #migLibreWrap thead th) {
+    background: #29292d !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion :is(#preamortBody, #migLibreFilasBody) td {
+    background: #111113 !important;
+    border-color: var(--dn-border) !important;
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion :is(#preamortBody, #migLibreFilasBody) tr:hover td {
+    background: #27272b !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #preamortBody .conv-preamort-type {
+    background: #3f3f46 !important;
+    border: 1px solid #71717a !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #preamortBody .conv-preamort-type--inicial {
+    background: rgba(255, 255, 255, 0.13) !important;
+    border-color: #8d8d96 !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #preamortBody .conv-preamort-type--cierre {
+    background: #52525b !important;
+    border-color: #a1a1aa !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion #preamortBody tr[style*="background:rgba(118,75,162"],
+body.dark-mode.darknight-mode #modalMigracion #preamortBody tr[style*="background:rgba(8,145,178"] {
+    background: rgba(255, 255, 255, 0.075) !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion .alert-info {
+    background: rgba(255, 255, 255, 0.075) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion .alert-success {
+    background: rgba(21, 128, 61, 0.18) !important;
+    border-color: rgba(74, 222, 128, 0.44) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion .alert-warning {
+    background: rgba(180, 83, 9, 0.20) !important;
+    border-color: rgba(251, 191, 36, 0.46) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode #modalMigracion .alert-danger {
+    background: rgba(185, 28, 28, 0.20) !important;
+    border-color: rgba(251, 113, 133, 0.46) !important;
+    color: #fda4af !important;
+}
+
+/* Conciliacion y comprobantes generados dinamicamente */
+body.dark-mode.darknight-mode #concilPagosWrap [style*="background:#f8fafc"],
+body.dark-mode.darknight-mode #concilPagosWrap [style*="background:#fafafa"] {
+    background: #1c1c1f !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #concilPagosWrap [style*="background:#e2e8f0"],
+body.dark-mode.darknight-mode #concilPagosWrap [style*="background:#cbd5e1"] {
+    background: #4b4b52 !important;
+}
+
+body.dark-mode.darknight-mode #concilPagosWrap [style*="background:#f0fdf4"] {
+    background: rgba(21, 128, 61, 0.18) !important;
+    border-color: rgba(74, 222, 128, 0.42) !important;
+}
+
+body.dark-mode.darknight-mode #concilPagosWrap [style*="background:#fffbeb"] {
+    background: rgba(180, 83, 9, 0.19) !important;
+    border-color: rgba(251, 191, 36, 0.42) !important;
+}
+
+/* Manual propio del modulo */
+body.dark-mode.darknight-mode #modalFaqConvenios .manual-tabs {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios .manual-tabs .nav-link {
+    background: transparent !important;
+    color: var(--dn-muted) !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios .manual-tabs .nav-link.active {
+    background: rgba(255, 255, 255, 0.11) !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 -2px #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios :is(.manual-pane-title, .manual-rule i) {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios :is(.manual-note, .manual-rule) {
+    background: rgba(35, 35, 38, 0.78) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios :is(.manual-list, .manual-step strong, .manual-rule strong) {
+    color: #eeeeef !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios :is(.manual-step, .manual-rule span) {
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios .manual-step-num {
+    background: linear-gradient(145deg, #65656d, #38383e) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode #modalFaqConvenios .manual-pill {
+    background: rgba(255, 255, 255, 0.09) !important;
+    border: 1px solid var(--dn-border) !important;
+    color: #e4e4e7 !important;
+}
+
+/* SweetAlert aplica confirmButtonColor como estilo inline; se conserva el tono
+   semantico con variantes oscuras y contraste suficiente. */
+body.dark-mode.darknight-mode .swal2-confirm[style*="118, 75, 162"],
+body.dark-mode.darknight-mode .swal2-confirm[style*="#764ba2"],
+body.dark-mode.darknight-mode .swal2-confirm[style*="59, 130, 246"],
+body.dark-mode.darknight-mode .swal2-confirm[style*="#3b82f6"] {
+    background: #52525b !important;
+    border-color: #71717a !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .swal2-confirm[style*="34, 197, 94"],
+body.dark-mode.darknight-mode .swal2-confirm[style*="#22c55e"] {
+    background: #166534 !important;
+    border-color: #22c55e !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .swal2-confirm[style*="245, 158, 11"],
+body.dark-mode.darknight-mode .swal2-confirm[style*="#f59e0b"],
+body.dark-mode.darknight-mode .swal2-confirm[style*="217, 119, 6"],
+body.dark-mode.darknight-mode .swal2-confirm[style*="#d97706"] {
+    background: #92400e !important;
+    border-color: #d97706 !important;
+    color: #ffffff !important;
+}
+
+/* Flatpickr del corte historico */
+body.dark-mode.darknight-mode .flatpickr-calendar .flatpickr-day.today {
+    background: #34343a !important;
+    border-color: #a1a1aa !important;
+    color: #ffffff !important;
+}
+
+/* Estilos inline neutrales de la vista y sus cinco modales */
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#5b2d8e"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#764ba2"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#7c3aed"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#3b82f6"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#2563eb"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#1e40af"] {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#1e293b"] {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#64748b"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#94a3b8"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#888"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#aaa"] {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#166534"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#15803d"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#16a34a"] {
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#92400e"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#b45309"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#d97706"] {
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#dc2626"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#ef4444"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#991b1b"] {
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="color:#0891b2"] {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#f8f5ff"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#f5f0ff"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fdfaff"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fafafa"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#f8fafc"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#f8f9fa"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#f1f5f9"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fff;"] {
+    background: #18181b !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#f0fdf4"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#dcfce7"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#d1fae5"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#bbf7d0"] {
+    background: rgba(21, 128, 61, 0.19) !important;
+    border-color: rgba(74, 222, 128, 0.42) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fef3c7"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fff8e1"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fffbeb"] {
+    background: rgba(180, 83, 9, 0.20) !important;
+    border-color: rgba(251, 191, 36, 0.44) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fff1f2"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fee2e2"],
+body.dark-mode.darknight-mode :is(.convenios-crear-page, #modalMigracion, #modalHistorial, #modalConciliacion, #modalSubirComprobante, #modalVerComprobante) [style*="background:#fff7f7"] {
+    background: rgba(185, 28, 28, 0.20) !important;
+    border-color: rgba(251, 113, 133, 0.44) !important;
+    color: #fda4af !important;
+}
+
+@media (max-width: 575.98px) {
+    body.dark-mode.darknight-mode .convenios-crear-page #amortPersonalizar .col-4,
+    body.dark-mode.darknight-mode .convenios-crear-page #amortResumenAplicacion .col-4,
+    body.dark-mode.darknight-mode #modalMigracion #migPreview .col-4 {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+
+    body.dark-mode.darknight-mode .convenios-crear-page :is(#rayoBtns, .conv-progress-info) {
+        align-items: stretch !important;
+    }
+
+    body.dark-mode.darknight-mode .convenios-crear-page #rayoBtns .rayo-btn {
+        flex: 1 1 100% !important;
+    }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    body.dark-mode.darknight-mode :is(.conv-header-gradient, .oferta-card, #modalMigracion .modal-content, #modalHistorial .modal-content) {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
+
+/* ========================================================================== */
+/* Historico de convenios                                                     */
+/* La vista declara su paleta clara dentro del contenido; estos selectores     */
+/* acotados vencen esa capa sin modificar otras areas de Reporteria.           */
+/* ========================================================================== */
+
+body.dark-mode.darknight-mode .convenios-historico-page,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-shell {
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-title,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-title {
+    color: #f5f5f6 !important;
+    text-shadow: 0 1px 18px rgba(255, 255, 255, 0.06) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page > .d-flex:first-child {
+    padding: 0.25rem 0.1rem !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page > .d-flex:first-child .text-muted,
+body.dark-mode.darknight-mode #cvhDetalleModal .modal-header .text-muted {
+    color: #a1a1aa !important;
+}
+
+/* Superficies crystal glass */
+body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-toolbar, .cvh-panel, .cvh-kpi, .cvh-combo-chart),
+body.dark-mode.darknight-mode #cvhDetalleModal :is(.cvi-panel, .cvi-kpi) {
+    background:
+        radial-gradient(circle at 92% 5%, rgba(255, 255, 255, 0.055), transparent 31%),
+        linear-gradient(145deg, rgba(29, 29, 32, 0.90), rgba(10, 10, 12, 0.96)) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+    box-shadow: 0 17px 42px rgba(0, 0, 0, 0.37), inset 0 1px rgba(255, 255, 255, 0.05) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(108%);
+    backdrop-filter: blur(20px) saturate(108%);
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-toolbar label {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-toolbar :is(.form-control, .form-select) {
+    background-color: rgba(8, 8, 10, 0.88) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+    color-scheme: dark;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-toolbar :is(.form-control, .form-select):focus {
+    border-color: #a1a1aa !important;
+    box-shadow: 0 0 0 3px rgba(228, 228, 231, 0.12) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-toolbar :is(.form-control, .form-select)::placeholder {
+    color: #777780 !important;
+}
+
+/* Selectores buscables de celula, oferta y gestor */
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-button {
+    background: rgba(8, 8, 10, 0.88) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #e4e4e7 !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.025) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-button:hover,
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-select.open .cvh-search-button {
+    background: #232326 !important;
+    border-color: #71717a !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-button:focus-visible {
+    outline: 0 !important;
+    border-color: #a1a1aa !important;
+    box-shadow: 0 0 0 3px rgba(228, 228, 231, 0.14) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-panel {
+    background: rgba(14, 14, 16, 0.985) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text-secondary) !important;
+    box-shadow: 0 22px 52px rgba(0, 0, 0, 0.58), inset 0 1px rgba(255, 255, 255, 0.055) !important;
+    -webkit-backdrop-filter: blur(22px) saturate(110%);
+    backdrop-filter: blur(22px) saturate(110%);
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-input {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-option {
+    background: transparent !important;
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-option:hover,
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-option:focus-visible {
+    background: rgba(255, 255, 255, 0.075) !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-search-option.active {
+    background: rgba(255, 255, 255, 0.13) !important;
+    color: #ffffff !important;
+    box-shadow: inset 3px 0 #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-search-empty, .cvh-search-options) {
+    color: #96969c !important;
+    scrollbar-color: #52525b #111113;
+}
+
+/* Indicadores */
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-kpi,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-kpi {
+    min-width: 0 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-kpi small,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-kpi small {
+    color: #96969c !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-kpi strong,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-kpi strong {
+    color: #f4f4f5 !important;
+    overflow-wrap: anywhere !important;
+}
+
+/* Comparativo Darknight: plata, champagne y oro palido. */
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-combo-head small,
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-combo-item span {
+    color: #96969c !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-combo-head strong,
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-combo-item strong {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-combo-bar {
+    background: #29292d !important;
+    box-shadow: inset 0 1px 5px rgba(0, 0, 0, 0.48) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-combo-segment.original, .cvh-dot.original) {
+    background: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-combo-segment.descuento, .cvh-dot.descuento) {
+    background: #b6a071 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-combo-segment.pagado, .cvh-dot.pagado) {
+    background: #f1e7c8 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-combo-item {
+    background: rgba(17, 17, 19, 0.82) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+/* Tabla principal */
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-panel .table-responsive,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-panel .table-responsive {
+    background: transparent !important;
+    scrollbar-color: #52525b #111113;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-table,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-table {
+    background: transparent !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-table thead,
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-table th,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-table thead,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-table th {
+    background: #242427 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-table tbody tr,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-table tbody tr {
+    background: rgba(11, 11, 13, 0.56) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-table tbody tr:nth-child(even),
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-table tbody tr:nth-child(even) {
+    background: rgba(30, 30, 33, 0.60) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-table tbody tr:hover,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.075) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-table td,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-table td {
+    background: transparent !important;
+    border-color: var(--dn-border) !important;
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-money, .cvh-table .fw-bold) {
+    color: #eeeeef !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-muted {
+    color: #96969c !important;
+}
+
+/* Estados y celulas */
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-badge,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-pill,
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-celula-badge {
+    border: 1px solid var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-badge.activo,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-pill.activo {
+    background: rgba(255, 255, 255, 0.10) !important;
+    border-color: #71717a !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-badge.completado,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-pill:is(.completado, .pagado) {
+    background: rgba(21, 128, 61, 0.24) !important;
+    border-color: rgba(74, 222, 128, 0.48) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-badge.cancelado,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-pill:is(.cancelado, .vencido) {
+    background: rgba(185, 28, 28, 0.24) !important;
+    border-color: rgba(251, 113, 133, 0.48) !important;
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-badge.neutral, .cvh-celula-badge.despachos),
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-pill.neutral {
+    background: #343438 !important;
+    border-color: #5a5a62 !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-celula-badge.callcenter {
+    background: rgba(21, 128, 61, 0.22) !important;
+    border-color: rgba(74, 222, 128, 0.44) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-celula-badge.campo,
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-reactivado,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-pill:is(.parcial, .pendiente, .pendiente_conciliar, .reactivado) {
+    background: rgba(180, 83, 9, 0.21) !important;
+    border-color: rgba(251, 191, 36, 0.46) !important;
+    color: #fcd34d !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-progress {
+    background: #343438 !important;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-progress > span {
+    background: linear-gradient(90deg, #15803d, #86efac) !important;
+}
+
+body.dark-mode.darknight-mode .convenios-historico-page .cvh-empty,
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-empty {
+    background: rgba(20, 20, 23, 0.76) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-empty.is-error {
+    background: rgba(127, 29, 29, 0.22) !important;
+    border-color: rgba(251, 113, 133, 0.48) !important;
+    color: #fda4af !important;
+}
+
+/* Reporte individual de pantalla completa */
+body.dark-mode.darknight-mode #cvhDetalleModal .modal-content,
+body.dark-mode.darknight-mode #cvhDetalleModal .modal-body {
+    background:
+        radial-gradient(circle at 84% 8%, rgba(255, 255, 255, 0.045), transparent 25%),
+        linear-gradient(145deg, #080809, #111113 55%, #070708) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .modal-header {
+    background: rgba(16, 16, 18, 0.94) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32), inset 0 1px rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .btn-close {
+    filter: invert(1) grayscale(1) brightness(1.7) !important;
+    opacity: 0.78 !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .btn-close:hover {
+    opacity: 1 !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-info {
+    background: rgba(16, 16, 18, 0.80) !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-info span {
+    color: #96969c !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-info strong,
+body.dark-mode.darknight-mode #cvhDetalleModal :is(.cvi-event h6, #cviModalCliente) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-timeline::before {
+    background: #3f3f46 !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-event::before {
+    background: #d4d4d8 !important;
+    border-color: #111113 !important;
+    box-shadow: 0 0 0 2px #52525b !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-event p {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .cvi-panel > .border-bottom {
+    background: rgba(255, 255, 255, 0.035) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #cvhDetalleModal .text-danger {
+    color: #fda4af !important;
+}
+
+/* Vista compacta: los controles siguen siendo utilizables sin comprimir cifras. */
+@media (max-width: 767.98px) {
+    body.dark-mode.darknight-mode .convenios-historico-page {
+        padding-left: 0.55rem !important;
+        padding-right: 0.55rem !important;
+    }
+
+    body.dark-mode.darknight-mode .convenios-historico-page > .d-flex:first-child {
+        align-items: stretch !important;
+    }
+
+    body.dark-mode.darknight-mode .convenios-historico-page > .d-flex:first-child > .d-flex {
+        width: 100% !important;
+    }
+
+    body.dark-mode.darknight-mode .convenios-historico-page > .d-flex:first-child > .d-flex :is(a, button) {
+        flex: 1 1 0 !important;
+    }
+
+    body.dark-mode.darknight-mode .convenios-historico-page .cvh-toolbar {
+        padding: 0.85rem !important;
+    }
+
+    body.dark-mode.darknight-mode .convenios-historico-page .cvh-kpi {
+        min-height: 82px !important;
+    }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    body.dark-mode.darknight-mode .convenios-historico-page :is(.cvh-toolbar, .cvh-panel, .cvh-kpi, .cvh-combo-chart, .cvh-search-panel),
+    body.dark-mode.darknight-mode #cvhDetalleModal :is(.modal-content, .cvi-panel, .cvi-kpi) {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
+
+/* ========================================================================== 
+   Estado de cuenta: consulta, resultado, cuotas y modales
+   ========================================================================== */
+
+/* Consulta inicial */
+body.dark-mode.darknight-mode .estado-cuenta-consulta-page .estado-cuenta-card {
+    background: linear-gradient(145deg, rgba(27, 27, 30, 0.92), rgba(10, 10, 12, 0.96)) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.42), inset 0 1px rgba(255, 255, 255, 0.05) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-consulta-page :is(h4, .form-label, .form-check-label) {
+    color: var(--dn-text) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-consulta-page #listaResultados {
+    background: #111113 !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: 0 18px 34px rgba(0, 0, 0, 0.48) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-consulta-page #listaResultados .list-group-item {
+    background: #171719 !important;
+    border-color: var(--dn-border) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-consulta-page #listaResultados .list-group-item:hover,
+body.dark-mode.darknight-mode .estado-cuenta-consulta-page #listaResultados .list-group-item:focus {
+    background: #2a2a2e !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-consulta-page .input-group-text {
+    background: #202023 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .swal2-html-container .pais-card-modal {
+    background: linear-gradient(145deg, #202023, #111113) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-html-container .pais-card-modal:hover {
+    border-color: #71717a !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.46) !important;
+}
+
+body.dark-mode.darknight-mode .swal2-html-container .pais-card-body-modal h5 {
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .swal2-html-container .pais-card-body-modal p {
+    color: var(--dn-muted) !important;
+}
+
+/* Cristal grafito del detalle */
+body.dark-mode.darknight-mode .estado-cuenta-page .sidebar-cliente > .card,
+body.dark-mode.darknight-mode .estado-cuenta-page .sidebar-cliente .card,
+body.dark-mode.darknight-mode .estado-cuenta-page .col-xl-8 > .card,
+body.dark-mode.darknight-mode .estado-cuenta-page .reference-card {
+    background: linear-gradient(145deg, rgba(29, 29, 32, 0.90), rgba(11, 11, 13, 0.95)) !important;
+    border-color: var(--dn-border) !important;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38), inset 0 1px rgba(255, 255, 255, 0.045) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(108%);
+    backdrop-filter: blur(18px) saturate(108%);
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .sidebar-cliente .user-avatar-section .card {
+    background: linear-gradient(145deg, rgba(35, 35, 39, 0.94), rgba(17, 17, 19, 0.96)) !important;
+    border-color: #60a5fa !important;
+    box-shadow: 0 0 0 1px rgba(96, 165, 250, 0.18), 0 16px 35px rgba(0, 0, 0, 0.34) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page :is(.ec-toolbar-titulo, .user-avatar-section .h6, .info-line strong) {
+    color: #f7f7f8 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .sidebar-cliente :is(.info-compact .info-label span:first-child, .ec-sidebar-metricas-row span.small, .user-avatar-section small, .info-line > span) {
+    color: #b5b5bb !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .sidebar-cliente .info-compact .info-label span:last-child,
+body.dark-mode.darknight-mode .estado-cuenta-page .sidebar-cliente .ec-sidebar-metricas-row h5 {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .sidebar-cliente .info-compact i.fa-lg {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .badge-container-ids .bg-label-primary {
+    background: rgba(37, 99, 235, 0.28) !important;
+    border: 1px solid rgba(96, 165, 250, 0.42) !important;
+    color: #bfdbfe !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .badge-container-ids .bg-label-secondary {
+    background: rgba(82, 82, 91, 0.52) !important;
+    border: 1px solid rgba(161, 161, 170, 0.36) !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .user-avatar-section .progress {
+    background: #303034 !important;
+    border: 1px solid var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .user-avatar-section .progress-bar {
+    background: linear-gradient(90deg, #2563eb, #60a5fa) !important;
+}
+
+/* El estatus principal se mantiene verde y con contraste suficiente. */
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-estatus-credito-badge {
+    background: linear-gradient(135deg, #166534, #15803d) !important;
+    border: 1px solid rgba(74, 222, 128, 0.72) !important;
+    color: #ffffff !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72) !important;
+    box-shadow: 0 8px 20px rgba(21, 128, 61, 0.27), inset 0 1px rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Resumen financiero */
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-resumen-pagos-metricas-wrap {
+    background: rgba(13, 13, 15, 0.88) !important;
+    border-color: #45454b !important;
+    box-shadow: 0 0 0 1px #45454b, inset 0 1px rgba(255, 255, 255, 0.035) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-metrica-pago-item {
+    background: linear-gradient(145deg, rgba(47, 47, 52, 0.90), rgba(25, 25, 28, 0.94)) !important;
+    border: 1px solid #48484f !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.05) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-metrica-pago-item :is(h5, span) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-metrica-pago-item .bg-label-success {
+    background: rgba(21, 128, 61, 0.30) !important;
+    border: 1px solid rgba(74, 222, 128, 0.40) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-metrica-pago-item :is(.bg-label-primary, .bg-label-facebook) {
+    background: rgba(37, 99, 235, 0.26) !important;
+    border: 1px solid rgba(96, 165, 250, 0.42) !important;
+    color: #bfdbfe !important;
+}
+
+/* Saldo GC: champagne claro para recuperar el icono aun en pantallas lejanas. */
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-saldo-gc-metrica .ec-saldo-gc-icon {
+    background: #f1e7c8 !important;
+    border: 1px solid #fff7dc !important;
+    color: #3f3521 !important;
+    box-shadow: 0 0 0 3px rgba(182, 160, 113, 0.18), 0 8px 20px rgba(0, 0, 0, 0.34) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-saldo-gc-metrica .ec-saldo-gc-icon i {
+    color: #3f3521 !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-saldo-gc-metrica h5 {
+    color: #fff7dc !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-saldo-gc-metrica span.small {
+    color: #d8c99f !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .ec-sidebar-metricas-row .bg-label-danger {
+    background: rgba(185, 28, 28, 0.27) !important;
+    border: 1px solid rgba(251, 113, 133, 0.42) !important;
+    color: #fda4af !important;
+}
+
+/* Tabla de cuotas */
+body.dark-mode.darknight-mode .estado-cuenta-page .tabla-scrollable {
+    background: rgba(11, 11, 13, 0.94) !important;
+    border: 1px solid var(--dn-border-strong) !important;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.40) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table,
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table td,
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table th {
+    color: #d4d4d8 !important;
+    border-color: #343438 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .tabla-scrollable .cuotas-table thead th {
+    background: #29292c !important;
+    color: #ffffff !important;
+    border-color: #45454b !important;
+    box-shadow: inset 0 -1px #52525b !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table tbody tr td {
+    background: rgba(18, 18, 20, 0.92) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table tbody tr:nth-child(odd) td {
+    background: rgba(35, 35, 39, 0.88) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table tbody tr:hover td {
+    background: #303034 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .badge {
+    color: #ffffff !important;
+    border: 1px solid transparent !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.46) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .badge.bg-success {
+    background: #166534 !important;
+    border-color: rgba(74, 222, 128, 0.64) !important;
+    color: #f0fdf4 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .badge.bg-danger {
+    background: #991b1b !important;
+    border-color: rgba(251, 113, 133, 0.66) !important;
+    color: #fff1f2 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .badge.bg-warning {
+    background: #854d0e !important;
+    border-color: rgba(251, 191, 36, 0.66) !important;
+    color: #fffbeb !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .badge.bg-secondary {
+    background: #3f3f46 !important;
+    border-color: #71717a !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .badge.bg-info {
+    background: #155e75 !important;
+    border-color: #22d3ee !important;
+    color: #ecfeff !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .badge-anticipo {
+    background: #115e59 !important;
+    border-color: #2dd4bf !important;
+    color: #f0fdfa !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .fila-anticipo-capital td {
+    background: rgba(19, 78, 74, 0.42) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table tr.fila-semana-actual td {
+    background: rgba(30, 58, 96, 0.58) !important;
+    box-shadow: inset 3px 0 #60a5fa !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table :is(.etiqueta-pago, .fecha-cuota .fa-calendar) {
+    color: #93c5fd !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table .etiqueta-aplicado {
+    color: #4ade80 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .cuotas-table :is(.contracargo-label, .contracargo-valor) {
+    color: #fb923c !important;
+}
+
+/* Controles con su semantica original sobre base oscura */
+body.dark-mode.darknight-mode .estado-cuenta-page .btn-dictaminar {
+    background: rgba(37, 99, 235, 0.22) !important;
+    border-color: rgba(96, 165, 250, 0.55) !important;
+    color: #bfdbfe !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .btn-condonar {
+    background: rgba(21, 128, 61, 0.24) !important;
+    border-color: rgba(74, 222, 128, 0.50) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .btn-notas {
+    background: rgba(133, 77, 14, 0.34) !important;
+    border-color: rgba(251, 191, 36, 0.52) !important;
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .btn-rastreo-neverpaid {
+    background: rgba(154, 52, 18, 0.28) !important;
+    border-color: rgba(251, 146, 60, 0.52) !important;
+    color: #fdba74 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .btn-aclaraciones {
+    background: rgba(14, 116, 144, 0.26) !important;
+    border-color: rgba(34, 211, 238, 0.50) !important;
+    color: #67e8f9 !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page :is(.btn-dictaminar, .btn-condonar, .btn-notas, .btn-rastreo-neverpaid, .btn-aclaraciones):hover {
+    filter: brightness(1.18) !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.38) !important;
+}
+
+/* Acordeones, referencias, notas y dialogos del modulo */
+body.dark-mode.darknight-mode .estado-cuenta-page .custom-accordion,
+body.dark-mode.darknight-mode .estado-cuenta-page .custom-accordion .accordion-item,
+body.dark-mode.darknight-mode .estado-cuenta-page .custom-accordion .accordion-body {
+    background: transparent !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .estado-cuenta-page .custom-accordion .accordion-button {
+    background: #202023 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalRFC, #modalDirecciones, #modalCondonar, #modalCondonarParcial, #modalDictamen, #modalNotas, #modalCallCenter, #modalAclaracionesGc) .reference-card {
+    background: linear-gradient(145deg, #242427, #121214) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalRFC, #modalDirecciones, #modalCondonar, #modalCondonarParcial, #modalDictamen, #modalNotas, #modalCallCenter, #modalAclaracionesGc) .reference-card :is(.reference-header, strong) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #modalNotas .nota-card {
+    background: linear-gradient(145deg, rgba(77, 55, 16, 0.78), rgba(35, 28, 15, 0.94)) !important;
+    border-color: #d6a93e !important;
+    color: #fff7d6 !important;
+}
+
+body.dark-mode.darknight-mode #modalNotas .nota-card :is(.nota-texto, .nota-fecha, .nota-autor) {
+    color: #f4dfaa !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalCondonar, #modalCondonarParcial, #modalAclaracionesGc) .alert-success {
+    background: rgba(21, 128, 61, 0.24) !important;
+    border-color: rgba(74, 222, 128, 0.44) !important;
+    color: #bbf7d0 !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalCondonar, #modalCondonarParcial, #modalAclaracionesGc) .alert-warning {
+    background: rgba(133, 77, 14, 0.30) !important;
+    border-color: rgba(251, 191, 36, 0.48) !important;
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalCondonar, #modalCondonarParcial, #modalAclaracionesGc) .alert-danger {
+    background: rgba(153, 27, 27, 0.28) !important;
+    border-color: rgba(251, 113, 133, 0.48) !important;
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode :is(#modalRFC, #modalDirecciones, #modalCondonar, #modalCondonarParcial, #modalDictamen, #modalNotas, #modalCallCenter, #modalAclaracionesGc) .table {
+    --bs-table-bg: transparent !important;
+    --bs-table-color: #d4d4d8 !important;
+    --bs-table-border-color: #3f3f46 !important;
+}
+
+/* Atlas / Expedientes */
+body.dark-mode.darknight-mode .atlas-expedientes-page {
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page :is(
+    .atlas-expedientes-title,
+    .atlas-expedientes-table-title,
+    .atlas-expedientes-main,
+    .atlas-expedientes-event-title,
+    .atlas-expedientes-detail-value,
+    .atlas-expedientes-detail-owner-name
+) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page :is(
+    .atlas-expedientes-subtitle,
+    .atlas-expedientes-scope-copy,
+    .atlas-expedientes-table-meta,
+    .atlas-expedientes-sub,
+    .atlas-expedientes-event-meta,
+    .atlas-expedientes-event-text,
+    .atlas-expedientes-detail-label,
+    .atlas-expedientes-detail-owner-label,
+    .atlas-expedientes-detail-owner-meta
+) {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-title i {
+    color: #93c5fd !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-filter-panel,
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table-panel,
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric,
+body.dark-mode.darknight-mode :is(#atlasExpedientesDetailModal, #atlasExpedientesMovementModal, #atlasExpedientesImportModal) :is(
+    .atlas-expedientes-event,
+    .atlas-expedientes-import-help
+) {
+    background: linear-gradient(145deg, rgba(28, 28, 31, 0.94), rgba(13, 13, 15, 0.96)) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-filter-panel,
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table-panel {
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-download-progress {
+    background: linear-gradient(145deg, rgba(28, 28, 31, 0.94), rgba(13, 13, 15, 0.96)) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-download-head {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-download-meta {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-download-bar {
+    background: #303034 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-download-progress.is-complete :is(
+    .atlas-expedientes-download-status i,
+    .atlas-expedientes-download-percent
+) {
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-download-progress.is-error :is(
+    .atlas-expedientes-download-status i,
+    .atlas-expedientes-download-percent
+) {
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric {
+    border-left-color: #71717a !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric.is-blue {
+    border-left-color: #60a5fa !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric.is-green {
+    border-left-color: #4ade80 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric.is-red {
+    border-left-color: #fb7185 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric.is-amber {
+    border-left-color: #fbbf24 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric-label {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-metric-value {
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-scope-badge {
+    background: rgba(37, 99, 235, 0.24) !important;
+    border: 1px solid rgba(96, 165, 250, 0.42) !important;
+    color: #bfdbfe !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table-head,
+body.dark-mode.darknight-mode .atlas-expedientes-page .dataTables_wrapper > :is(.row, .dt-layout-row) {
+    background: rgba(10, 10, 12, 0.52) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .dataTables_wrapper :is(
+    .dataTables_filter,
+    .dataTables_length,
+    .dataTables_info,
+    .dataTables_paginate,
+    .dt-search,
+    .dt-length,
+    .dt-info,
+    .dt-paging
+),
+body.dark-mode.darknight-mode .atlas-expedientes-page .dataTables_wrapper :is(.dataTables_filter, .dataTables_length, .dt-search, .dt-length) label {
+    color: #c7c7cb !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table {
+    --bs-table-bg: transparent !important;
+    --bs-table-color: #d4d4d8 !important;
+    --bs-table-border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table > thead > tr > th {
+    background: #202023 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table > tbody > tr > td {
+    background: rgba(18, 18, 20, 0.94) !important;
+    border-color: var(--dn-border) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table > tbody > tr:nth-child(even) > td {
+    background: rgba(31, 31, 34, 0.94) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .atlas-expedientes-table > tbody > tr:hover > td {
+    background: #303034 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .select2-container--default .select2-selection--single .select2-selection__placeholder {
+    color: #96969c !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .select2-container--default .select2-selection--single .select2-selection__arrow b {
+    border-top-color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-status.is-pending {
+    background: #303034 !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-status.is-delivered {
+    background: rgba(21, 128, 61, 0.28) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-status.is-not-delivered {
+    background: rgba(153, 27, 27, 0.30) !important;
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-status.is-incident {
+    background: rgba(133, 77, 14, 0.34) !important;
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-status.is-corporate {
+    background: linear-gradient(135deg, rgba(182, 160, 113, 0.24), rgba(82, 72, 52, 0.30)) !important;
+    border: 1px solid rgba(241, 231, 200, 0.32) !important;
+    color: #f1e7c8 !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-status.is-corporate i {
+    color: #e2c98f !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-source.is-layout {
+    background: rgba(109, 40, 217, 0.30) !important;
+    color: #ddd6fe !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-source.is-mobile {
+    background: rgba(29, 78, 216, 0.30) !important;
+    color: #bfdbfe !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-source.is-manual {
+    background: rgba(3, 105, 161, 0.34) !important;
+    color: #bae6fd !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-expedientes-page, #atlasExpedientesDetailModal) .atlas-expedientes-source.is-legacy {
+    background: #303034 !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page :is(.btn-label-primary, .btn-label-secondary) {
+    background: rgba(82, 82, 91, 0.44) !important;
+    border-color: #52525b !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .btn-label-success {
+    background: rgba(21, 128, 61, 0.28) !important;
+    border-color: rgba(74, 222, 128, 0.42) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .btn-label-danger {
+    background: rgba(153, 27, 27, 0.28) !important;
+    border-color: rgba(251, 113, 133, 0.42) !important;
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .btn-label-warning {
+    background: rgba(133, 77, 14, 0.30) !important;
+    border-color: rgba(251, 191, 36, 0.44) !important;
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode .atlas-expedientes-page .alert-info,
+body.dark-mode.darknight-mode #atlasExpedientesImportModal .atlas-expedientes-import-help {
+    background: rgba(30, 64, 175, 0.22) !important;
+    border-color: rgba(96, 165, 250, 0.42) !important;
+    color: #bfdbfe !important;
+}
+
+body.dark-mode.darknight-mode #atlasExpedientesImportModal .atlas-expedientes-import-help strong {
+    color: #dbeafe !important;
+}
+
+body.dark-mode.darknight-mode :is(#atlasExpedientesDetailModal, #atlasExpedientesMovementModal, #atlasExpedientesImportModal) .modal-content {
+    background: linear-gradient(145deg, rgba(27, 27, 30, 0.98), rgba(9, 9, 11, 0.99)) !important;
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode :is(#atlasExpedientesDetailModal, #atlasExpedientesMovementModal, #atlasExpedientesImportModal) .btn-close {
+    filter: invert(1) grayscale(1);
+    opacity: .72;
+}
+
+body.dark-mode.darknight-mode #atlasExpedientesDetailModal :is(
+    .atlas-expedientes-event-title,
+    .atlas-expedientes-detail-value,
+    .atlas-expedientes-detail-owner-name
+) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #atlasExpedientesDetailModal :is(
+    .atlas-expedientes-event-meta,
+    .atlas-expedientes-event-text,
+    .atlas-expedientes-detail-label,
+    .atlas-expedientes-detail-owner-label,
+    .atlas-expedientes-detail-owner-meta
+) {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode #atlasExpedientesDetailModal .atlas-expedientes-detail-item {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #atlasExpedientesDetailModal .atlas-expedientes-event {
+    border-left-color: #60a5fa !important;
+}
+
+body.dark-mode.darknight-mode #atlasExpedientesDetailModal .atlas-expedientes-detail-owner-icon {
+    background: rgba(37, 99, 235, 0.24) !important;
+    color: #93c5fd !important;
+}
+
+/* Atlas / Asistencias */
+body.dark-mode.darknight-mode .atlas-attendance-page {
+    color: var(--dn-text-secondary) !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) :is(
+    .atlas-attendance-title,
+    .atlas-attendance-table-title,
+    .atlas-attendance-main,
+    .atlas-attendance-detail-title,
+    .atlas-attendance-coverage-title,
+    .atlas-attendance-credit-value,
+    .atlas-evidence-routes-title,
+    .atlas-evidence-route-name,
+    .atlas-attendance-image-viewer-title
+) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) :is(
+    .atlas-attendance-subtitle,
+    .atlas-attendance-table-meta,
+    .atlas-attendance-sub,
+    .atlas-agency-visits-summary,
+    .atlas-attendance-branch-line,
+    .atlas-evidence-modal-meta,
+    .atlas-attendance-detail-stat-label,
+    .atlas-attendance-detail-stat-sub,
+    .atlas-attendance-coverage-period,
+    .atlas-attendance-coverage-label,
+    .atlas-attendance-coverage-stat-label,
+    .atlas-attendance-coverage-loading,
+    .atlas-attendance-detail-meta,
+    .atlas-attendance-credit-loading,
+    .atlas-attendance-credit-unavailable,
+    .atlas-attendance-visit-line,
+    .atlas-attendance-history-head,
+    .atlas-attendance-history-kind,
+    .atlas-evidence-empty,
+    .atlas-evidence-routes-meta,
+    .atlas-evidence-route-detail,
+    .atlas-attendance-image-viewer-subtitle,
+    .atlas-attendance-image-viewer-loading,
+    .atlas-attendance-image-viewer-footer
+) {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-title i,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.modal-title, .atlas-attendance-detail-title, .atlas-evidence-routes-title, .atlas-attendance-image-viewer-title) i {
+    color: #e2c98f !important;
+}
+
+/* Cristal y superficies principales */
+body.dark-mode.darknight-mode .atlas-attendance-page :is(.atlas-attendance-filter-panel, .atlas-attendance-table-panel),
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(
+    .atlas-attendance-detail-stat,
+    .atlas-attendance-coverage,
+    .atlas-attendance-detail-table-wrap,
+    .atlas-attendance-history-table-wrap,
+    .atlas-evidence-route-item
+) {
+    background: linear-gradient(145deg, rgba(28, 28, 31, 0.94), rgba(13, 13, 15, 0.97)) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.045) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page :is(.atlas-attendance-filter-panel, .atlas-attendance-table-panel) {
+    -webkit-backdrop-filter: blur(18px) saturate(108%);
+    backdrop-filter: blur(18px) saturate(108%);
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-table-head,
+body.dark-mode.darknight-mode .atlas-attendance-page .dataTables_wrapper > :is(.row, .dt-layout-row) {
+    background: rgba(10, 10, 12, 0.56) !important;
+    border-color: var(--dn-border) !important;
+}
+
+/* Filtros y controles generados por DataTables/Select2 */
+body.dark-mode.darknight-mode .atlas-attendance-page :is(.form-control, .form-select),
+body.dark-mode.darknight-mode :is(#atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) :is(.form-control, .form-select),
+body.dark-mode.darknight-mode .atlas-attendance-page .select2-container--default .select2-selection--single,
+body.dark-mode.darknight-mode .atlas-attendance-page .dataTables_wrapper :is(input, select) {
+    background-color: rgba(10, 10, 12, 0.88) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #e4e4e7 !important;
+    color-scheme: dark;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .select2-container--default .select2-selection--single .select2-selection__placeholder {
+    color: #96969c !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .select2-container--default .select2-selection--single .select2-selection__arrow b {
+    border-top-color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .dataTables_wrapper :is(
+    .dataTables_filter,
+    .dataTables_length,
+    .dataTables_info,
+    .dataTables_paginate,
+    .dt-search,
+    .dt-length,
+    .dt-info,
+    .dt-paging
+),
+body.dark-mode.darknight-mode .atlas-attendance-page .dataTables_wrapper :is(.dataTables_filter, .dataTables_length, .dt-search, .dt-length) label {
+    color: #c7c7cb !important;
+}
+
+/* Tabla principal y detalle operativo */
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-table,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-detail-table, .atlas-attendance-history-table) {
+    --bs-table-bg: transparent !important;
+    --bs-table-color: #d4d4d8 !important;
+    --bs-table-border-color: var(--dn-border) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-table > thead > tr > th,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-detail-table, .atlas-attendance-history-table) > thead > tr > th {
+    background: #202023 !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-table > tbody > tr > td,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-detail-table, .atlas-attendance-history-table) > tbody > tr > td {
+    background: rgba(18, 18, 20, 0.94) !important;
+    border-color: var(--dn-border) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-table > tbody > tr:nth-child(even) > td,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-table > tbody > tr:nth-child(even) > td {
+    background: rgba(31, 31, 34, 0.94) !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-table > tbody > tr:hover > td,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-table > tbody > tr:hover > td {
+    background: #303034 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-empty,
+body.dark-mode.darknight-mode .atlas-attendance-page table.dataTable td.dataTables_empty {
+    background: rgba(18, 18, 20, 0.94) !important;
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .dtr-details {
+    background: #18181b !important;
+    border-color: var(--dn-border) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-history-panel {
+    background: rgba(9, 9, 11, 0.64) !important;
+    border-left-color: #e2c98f !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(
+    .atlas-attendance-visit-line strong,
+    .atlas-attendance-evidence-summary
+) {
+    color: #f4f4f5 !important;
+}
+
+/* Iconos, detalle y acciones */
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-cell-icon,
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-detail-button,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-coverage-icon, .atlas-attendance-agency-icon, .atlas-attendance-image-viewer-nav) {
+    border: 1px solid var(--dn-border-strong) !important;
+    background: rgba(82, 82, 91, 0.38) !important;
+    color: #e2c98f !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-cell-icon.is-collaborator {
+    background: rgba(13, 148, 136, 0.18) !important;
+    border-color: rgba(94, 234, 212, 0.30) !important;
+    color: #99f6e4 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-cell-icon.is-visits {
+    background: rgba(21, 128, 61, 0.22) !important;
+    border-color: rgba(74, 222, 128, 0.32) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-detail-button:hover,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-image-viewer-nav:hover {
+    background: #3f3f46 !important;
+    border-color: rgba(241, 231, 200, 0.45) !important;
+    color: #fff7df !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-detail-button:focus-visible,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-image-viewer-nav, .atlas-attendance-image-thumb):focus-visible {
+    outline: 2px solid #f1e7c8 !important;
+    outline-offset: 2px !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-branch-line strong {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode .atlas-attendance-page .atlas-attendance-branch-line.is-missed strong {
+    color: #fcd34d !important;
+}
+
+/* Estados de asistencia: el color conserva significado, no estructura. */
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal) .atlas-attendance-badge {
+    border: 1px solid var(--dn-border) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal) .atlas-attendance-status-cumplida {
+    background: rgba(21, 128, 61, 0.28) !important;
+    border-color: rgba(74, 222, 128, 0.38) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal) .atlas-attendance-status-no-realizada {
+    background: rgba(153, 27, 27, 0.30) !important;
+    border-color: rgba(251, 113, 133, 0.40) !important;
+    color: #fecdd3 !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal) .atlas-attendance-status-fuera {
+    background: rgba(133, 77, 14, 0.34) !important;
+    border-color: rgba(251, 191, 36, 0.42) !important;
+    color: #fde68a !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal) .atlas-attendance-status-mixta {
+    background: linear-gradient(135deg, rgba(182, 160, 113, 0.24), rgba(82, 72, 52, 0.30)) !important;
+    border-color: rgba(241, 231, 200, 0.34) !important;
+    color: #f1e7c8 !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal) .atlas-attendance-status-en-visita {
+    background: rgba(14, 116, 144, 0.28) !important;
+    border-color: rgba(103, 232, 249, 0.36) !important;
+    color: #a5f3fc !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceEvidenceModal) :is(
+    .atlas-attendance-status-gestion-sin-visita,
+    .atlas-attendance-status-programada
+) {
+    background: #303034 !important;
+    border-color: #52525b !important;
+    color: #e4e4e7 !important;
+}
+
+/* Resumen, cobertura y métricas dentro del modal */
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-stat {
+    --atlas-stat-accent: #d4d4d8 !important;
+    --atlas-stat-soft: rgba(82, 82, 91, 0.34) !important;
+    --atlas-stat-border: rgba(255, 255, 255, 0.16) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-stat.is-teal {
+    --atlas-stat-accent: #99f6e4 !important;
+    --atlas-stat-soft: rgba(13, 148, 136, 0.18) !important;
+    --atlas-stat-border: rgba(94, 234, 212, 0.30) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-stat.is-blue {
+    --atlas-stat-accent: #e2c98f !important;
+    --atlas-stat-soft: rgba(182, 160, 113, 0.18) !important;
+    --atlas-stat-border: rgba(241, 231, 200, 0.28) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-stat.is-indigo {
+    --atlas-stat-accent: #e4e4e7 !important;
+    --atlas-stat-soft: rgba(82, 82, 91, 0.32) !important;
+    --atlas-stat-border: rgba(212, 212, 216, 0.24) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-stat.is-rose {
+    --atlas-stat-accent: #f1e7c8 !important;
+    --atlas-stat-soft: rgba(113, 97, 68, 0.22) !important;
+    --atlas-stat-border: rgba(241, 231, 200, 0.28) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-detail-stat-icon {
+    border: 1px solid var(--atlas-stat-border) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-coverage-track {
+    background: #303034 !important;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.52) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-coverage-fill {
+    background: linear-gradient(90deg, #8f7b50, #e2c98f) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-coverage-value, .atlas-attendance-coverage-stat-value) {
+    color: #f1e7c8 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-coverage-stat {
+    background: rgba(31, 31, 34, 0.78) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-coverage-stat.is-overdue {
+    background: rgba(153, 27, 27, 0.20) !important;
+    border-color: rgba(251, 113, 133, 0.34) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-coverage-stat.is-overdue .atlas-attendance-coverage-stat-value {
+    color: #fda4af !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-detail-section, .atlas-evidence-routes) {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-credit-tag {
+    background: #303034 !important;
+    border: 1px solid var(--dn-border) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-credit-tag.is-managed {
+    background: rgba(82, 82, 91, 0.42) !important;
+    border-color: rgba(212, 212, 216, 0.24) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-credit-tag.is-sold {
+    background: rgba(21, 128, 61, 0.24) !important;
+    border-color: rgba(74, 222, 128, 0.34) !important;
+    color: #86efac !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-credit-tag.is-visit {
+    background: rgba(13, 148, 136, 0.20) !important;
+    border-color: rgba(94, 234, 212, 0.30) !important;
+    color: #99f6e4 !important;
+}
+
+/* Rutas Spartan */
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-routes-search .form-control {
+    background: rgba(9, 9, 11, 0.72) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-routes-search .form-control::placeholder,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-routes-search > i {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-route-item {
+    background: rgba(18, 18, 20, 0.88) !important;
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-route-toggle {
+    background: rgba(18, 18, 20, 0.88) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-route-toggle:hover {
+    background: rgba(39, 39, 42, 0.88) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(
+    .atlas-evidence-route-name,
+    .atlas-route-monitor-branches-title,
+    .atlas-route-monitor-branch-name,
+    .atlas-route-monitor-map-title,
+    .atlas-route-monitor-selection-name
+) {
+    color: #f4f4f5 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(
+    .atlas-evidence-route-period,
+    .atlas-route-monitor-count,
+    .atlas-route-monitor-branch-meta,
+    .atlas-route-monitor-selection-meta
+) {
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-route-chip {
+    background: rgba(37, 99, 235, 0.16) !important;
+    border-color: rgba(96, 165, 250, 0.32) !important;
+    color: #bfdbfe !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-route-badge {
+    background: linear-gradient(135deg, rgba(182, 160, 113, 0.22), rgba(82, 72, 52, 0.28)) !important;
+    border: 1px solid rgba(241, 231, 200, 0.30) !important;
+    color: #f1e7c8 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(
+    .atlas-route-monitor,
+    .atlas-route-monitor-branches,
+    .atlas-route-monitor-branches-head,
+    .atlas-route-monitor-branch
+) {
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(
+    .atlas-route-monitor-branches,
+    .atlas-route-monitor-map-pane
+) {
+    background: rgba(9, 9, 11, 0.64) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-route-monitor-branch:hover {
+    background: rgba(39, 39, 42, 0.86) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-route-monitor-branch.is-active {
+    background: rgba(37, 99, 235, 0.18) !important;
+    box-shadow: inset 3px 0 #60a5fa !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-route-monitor-order {
+    background: rgba(37, 99, 235, 0.22) !important;
+    color: #bfdbfe !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-route-monitor-selection {
+    background: rgba(24, 24, 27, 0.92) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-route-monitor-selection-icon {
+    background: rgba(37, 99, 235, 0.20) !important;
+    color: #93c5fd !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-evidence-route-map-media {
+    background: #09090b !important;
+    border-color: var(--dn-border-strong) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .leaflet-popup-content-wrapper,
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .leaflet-popup-tip {
+    background: #18181b !important;
+    color: #e4e4e7 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-route-monitor-popup :is(strong, span) {
+    color: #e4e4e7 !important;
+}
+
+/* Modales de descarga y detalle */
+body.dark-mode.darknight-mode :is(#atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) .modal-content {
+    background: linear-gradient(145deg, rgba(27, 27, 30, 0.98), rgba(9, 9, 11, 0.99)) !important;
+    border-color: var(--dn-border-strong) !important;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.62), inset 0 1px rgba(255, 255, 255, 0.055) !important;
+}
+
+body.dark-mode.darknight-mode :is(#atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) :is(.modal-header, .modal-footer) {
+    background: rgba(18, 18, 20, 0.78) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode :is(#atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) .modal-body {
+    background: rgba(8, 8, 9, 0.42) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode :is(#atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) .btn-close {
+    filter: invert(1) grayscale(1);
+    opacity: .76;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceDownloadModal) .btn-success {
+    background: linear-gradient(145deg, #166534, #14532d) !important;
+    border-color: #22c55e !important;
+    color: #ffffff !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.30), inset 0 1px rgba(255, 255, 255, 0.08) !important;
+}
+
+body.dark-mode.darknight-mode :is(.atlas-attendance-page, #atlasAttendanceDownloadModal) .btn-success:hover {
+    background: linear-gradient(145deg, #15803d, #166534) !important;
+    border-color: #4ade80 !important;
+}
+
+body.dark-mode.darknight-mode :is(#atlasAttendanceEvidenceModal, #atlasAttendanceDownloadModal) .alert-info {
+    background: rgba(82, 82, 91, 0.34) !important;
+    border-color: var(--dn-border-strong) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceDownloadModal .invalid-feedback {
+    color: #fda4af !important;
+}
+
+/* Visor fotográfico: forma parte del modal y no debe abrir una isla clara. */
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-image-viewer {
+    background: linear-gradient(145deg, #18181b, #080809) !important;
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-image-viewer-head, .atlas-attendance-image-viewer-footer) {
+    background: rgba(18, 18, 20, 0.94) !important;
+    border-color: var(--dn-border) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-image-viewer-stage {
+    background: radial-gradient(circle at 50% 42%, #242427 0%, #09090b 68%) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-image-thumb {
+    background: #202023 !important;
+    border-color: transparent !important;
+    color: #a1a1aa !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-image-thumb:hover {
+    border-color: rgba(241, 231, 200, 0.46) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-image-thumb.is-active {
+    border-color: #e2c98f !important;
+    box-shadow: 0 0 0 2px rgba(226, 201, 143, 0.18) !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal .atlas-attendance-image-thumb canvas {
+    background: #09090b !important;
+}
+
+body.dark-mode.darknight-mode #atlasAttendanceEvidenceModal :is(.atlas-attendance-image-filmstrip, .atlas-attendance-detail-table-wrap) {
+    scrollbar-color: #52525b #18181b;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    body.dark-mode.darknight-mode .estado-cuenta-consulta-page .estado-cuenta-card,
+    body.dark-mode.darknight-mode .estado-cuenta-page :is(.card, .reference-card, .ec-resumen-pagos-metricas-wrap, .ec-metrica-pago-item),
+    body.dark-mode.darknight-mode .atlas-attendance-page :is(.atlas-attendance-filter-panel, .atlas-attendance-table-panel) {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
